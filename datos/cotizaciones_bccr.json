@@ -1,0 +1,306 @@
+{
+  "esquema": "finova-bancos-1",
+  "moneda": "USD",
+  "contramoneda": "CRC",
+  "fuente": "BCCR · ventanilla (SDDE)",
+  "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
+  "consultado": "2026-11-28T07:43:25.810358+00:00",
+  "cotizaciones": [
+    {
+      "entidad": "ARI Casa de Cambio Internacional S.A",
+      "compra": 440.11,
+      "venta": 445.98,
+      "fecha": "2026-11-27",
+      "tipo": "Casas de Cambio",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Airpak Casa de Cambio",
+      "compra": 440.0,
+      "venta": 457.0,
+      "fecha": "2026-11-24",
+      "tipo": "Casas de Cambio",
+      "desactualizada": false
+    },
+    {
+      "entidad": "BCT Valores, Puesto De Bolsa, S.A.",
+      "compra": 433.0,
+      "venta": 451.0,
+      "fecha": "2026-11-27",
+      "tipo": "Puestos de Bolsa",
+      "desactualizada": false
+    },
+    {
+      "entidad": "BN Valores S.A., Puesto de Bolsa",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-27",
+      "tipo": "Puestos de Bolsa",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco BAC San José S.A.",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-27",
+      "tipo": "Bancos privados",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco BCT S.A.",
+      "compra": 433.0,
+      "venta": 451.0,
+      "fecha": "2026-11-27",
+      "tipo": "Bancos privados",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco CMB (Costa Rica) S.A.",
+      "compra": 430.0,
+      "venta": 454.0,
+      "fecha": "2026-11-24",
+      "tipo": "Bancos privados",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco Cathay de Costa Rica S.A.",
+      "compra": 437.2,
+      "venta": 449.7,
+      "fecha": "2026-11-19",
+      "tipo": "Bancos privados",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco Davivienda (Costa Rica) S.A",
+      "compra": 433.0,
+      "venta": 451.0,
+      "fecha": "2026-11-20",
+      "tipo": "Bancos privados",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco General (Costa Rica) S.A.",
+      "compra": 435.0,
+      "venta": 450.0,
+      "fecha": "2026-11-27",
+      "tipo": "Bancos privados",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco Improsa S.A.",
+      "compra": 433.0,
+      "venta": 451.0,
+      "fecha": "2026-11-19",
+      "tipo": "Bancos privados",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco Lafise S.A.",
+      "compra": 433.0,
+      "venta": 451.0,
+      "fecha": "2026-11-27",
+      "tipo": "Bancos privados",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco Nacional de Costa Rica",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-27",
+      "tipo": "Bancos públicos",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco Popular y de Desarrollo Comunal",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-26",
+      "tipo": "Bancos públicos",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco Promérica S.A.",
+      "compra": 432.0,
+      "venta": 450.0,
+      "fecha": "2026-11-23",
+      "tipo": "Bancos privados",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Banco de Costa Rica",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-19",
+      "tipo": "Bancos públicos",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Casa de Cambio Cambia con Wiz Limitada",
+      "compra": 362.0,
+      "venta": 542.5,
+      "fecha": "2026-11-09",
+      "tipo": "Casas de Cambio",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Casa de Cambio Global Exchange",
+      "compra": 357.93,
+      "venta": 536.89,
+      "fecha": "2026-11-27",
+      "tipo": "Casas de Cambio",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Casa de Cambio Teledolar S. A.",
+      "compra": 440.0,
+      "venta": 457.0,
+      "fecha": "2026-11-28",
+      "tipo": "Casas de Cambio",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Coope-ANDE N°1 R.L.",
+      "compra": 437.0,
+      "venta": 451.5,
+      "fecha": "2026-11-25",
+      "tipo": "Cooperativas",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Coopecaja R.L.",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-26",
+      "tipo": "Cooperativas",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Coopemep R.L.",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-27",
+      "tipo": "Cooperativas",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Cooperativa COOCIQUE R.L.",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-27",
+      "tipo": "Cooperativas",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Cooperativa CREDECOOP R.L.",
+      "compra": 435.0,
+      "venta": 453.0,
+      "fecha": "2026-11-20",
+      "tipo": "Cooperativas",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Cooperativa Coopealianza R.L.",
+      "compra": 436.0,
+      "venta": 452.0,
+      "fecha": "2026-11-19",
+      "tipo": "Cooperativas",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Cooperativa Nacional de Educadores R.L. (COOPENAE)",
+      "compra": 437.0,
+      "venta": 450.0,
+      "fecha": "2026-11-24",
+      "tipo": "Cooperativas",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Cooperativa San Marcos R.L.",
+      "compra": 437.0,
+      "venta": 450.0,
+      "fecha": "2026-11-19",
+      "tipo": "Cooperativas",
+      "desactualizada": false
+    },
+    {
+      "entidad": "DAVIBANK de Costa Rica S.A.",
+      "compra": 433.0,
+      "venta": 451.0,
+      "fecha": "2026-11-27",
+      "tipo": "Bancos privados",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Financiera Cafsa S.A.",
+      "compra": 432.0,
+      "venta": 450.0,
+      "fecha": "2026-11-27",
+      "tipo": "Financieras",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Financiera Comeca S.A.",
+      "compra": 435.0,
+      "venta": 455.0,
+      "fecha": "2026-11-16",
+      "tipo": "Financieras",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Financiera MultiMoney S.A.",
+      "compra": 438.0,
+      "venta": 448.0,
+      "fecha": "2026-11-27",
+      "tipo": "Financieras",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Grupo Mutual Alajuela - La Vivienda de Ahorro y Préstamo",
+      "compra": 435.0,
+      "venta": 450.0,
+      "fecha": "2026-11-19",
+      "tipo": "Mutuales de Vivienda",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Mercado Valores de Costa Rica Puesto de Bolsa",
+      "compra": 434.0,
+      "venta": 452.0,
+      "fecha": "2026-11-24",
+      "tipo": "Puestos de Bolsa",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Mutual Cartago de Ahorro y Préstamo",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-20",
+      "tipo": "Mutuales de Vivienda",
+      "desactualizada": false
+    },
+    {
+      "entidad": "PB Inversiones SAMA",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-27",
+      "tipo": "Puestos de Bolsa",
+      "desactualizada": false
+    },
+    {
+      "entidad": "PRIVAL Securities Puesto de Bolsa S.A",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-27",
+      "tipo": "Puestos de Bolsa",
+      "desactualizada": false
+    },
+    {
+      "entidad": "Popular Valores, Puesto de Bolsa",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-11-26",
+      "tipo": "Puestos de Bolsa",
+      "desactualizada": false
+    }
+  ]
+}
