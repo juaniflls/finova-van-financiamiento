@@ -787,12 +787,13 @@ function mostrarBancosCR(){
  if(!cotizacionesCR){res.innerHTML='';tabla.innerHTML='';if(!ocupadoBancosCR)notice('estadoBancosCR','Actualice las cotizaciones USD/CRC o abra un archivo de actualización.');return;}
  const monto=N($('montoBancoCR').value),fee=N($('comisionBancoCR').value),q=$('buscarBancoCR').value.trim().toLocaleLowerCase('es');
  if(!Number.isFinite(monto)||monto<0||!Number.isFinite(fee)||fee<0){res.innerHTML='';tabla.innerHTML='';notice('estadoBancosCR','Introduzca un monto y una comisión no negativos.','warn');return;}
- const hoy=fechaCR(), filas=cotizacionesCR.cotizaciones.map(x=>({...x,neto:monto*(b==='USD'?x.compra:1/x.venta)-fee,vigente:x.fecha===hoy&&!x.desactualizada}));
- const visibles=filas.filter(x=>x.entidad.toLocaleLowerCase('es').includes(q)).sort((a,b)=>Number(b.vigente)-Number(a.vigente)||b.neto-a.neto);
- const vigentes=visibles.filter(x=>x.vigente&&x.neto>=0), mejor=vigentes[0];
- kpis('resumenBancosCR',[['Entidades en la consulta',String(filas.length)],['Con fecha de hoy',String(filas.filter(x=>x.vigente).length)],['Mayor monto neto · hoy',mejor?fmt(mejor.neto,2)+' '+d:'Sin dato de hoy']]);
- tabla.innerHTML=table(['Entidad','Compra ₡/USD','Venta ₡/USD','Fecha de dato','Neto '+d,'Estado'],visibles.map(x=>[x.entidad,fmt(x.compra,2),fmt(x.venta,2),x.fecha,fmt(x.neto,2),x.vigente?'Fecha de hoy':'Dato anterior / no vigente']));
- notice('estadoBancosCR',`${cotizacionesCR.fuente} · recopilación ${cotizacionesCR.consultado}. ${b==='USD'?'Venta de dólares al banco: se usa compra.':'Compra de dólares al banco: se divide por venta.'} ${mejor?'Mejor monto neto entre los registros de hoy visibles: '+mejor.entidad+'.':'No hay un mejor banco vigente verificable en los registros visibles.'}` ,mejor?'good':'warn');
+ const hoy=fechaCR(), filas=cotizacionesCR.cotizaciones.map(x=>({...x,neto:monto*(b==='USD'?x.compra:1/x.venta)-fee,actualizadaHoy:x.fecha===hoy}));
+ const visibles=filas.filter(x=>x.entidad.toLocaleLowerCase('es').includes(q)).sort((a,z)=>z.neto-a.neto||(b==='USD'?z.compra-a.compra:a.venta-z.venta)||z.fecha.localeCompare(a.fecha)||a.entidad.localeCompare(z.entidad,'es'));
+ const mejor=visibles.find(x=>!x.desactualizada), tasa=mejor?(b==='USD'?mejor.compra:mejor.venta):null;
+ kpis('resumenBancosCR',[['Entidades mostradas',String(visibles.length)],['Actualizadas hoy',String(visibles.filter(x=>x.actualizadaHoy).length)],['Mejor tasa publicada · '+(b==='USD'?'compra':'venta'),mejor?'₡'+fmt(tasa,2)+' / USD':'—'],['Monto neto estimado',mejor?fmt(mejor.neto,2)+' '+d:'—']]);
+ tabla.innerHTML=table(['Entidad','Compra ₡/USD','Venta ₡/USD','Neto '+d,'Última actualización'],visibles.map(x=>[(x===mejor?'★ ':'')+x.entidad,fmt(x.compra,2),fmt(x.venta,2),fmt(x.neto,2),x.fecha+(x.desactualizada?' · Fuente advierte rezago':x.actualizadaHoy?' · Hoy':'')]));
+ const detalle=mejor?'Mejor cotización publicada entre las entidades mostradas sin alerta de rezago: '+mejor.entidad+' · ₡'+fmt(tasa,2)+' por USD · Neto estimado '+fmt(mejor.neto,2)+' '+d+' · Última actualización de la entidad: '+mejor.fecha+'.':'No hay cotizaciones sin alerta de rezago para este filtro.';
+ notice('estadoBancosCR',`${cotizacionesCR.fuente} · Recopilación: ${cotizacionesCR.consultado}. ${b==='USD'?'Venta de dólares: se multiplica por la tasa de compra.':'Compra de dólares: se divide por la tasa de venta.'} ${detalle} La fecha anterior no implica por sí sola que la cotización haya dejado de regir. Confirme el precio con la entidad antes de operar.`,mejor&&mejor.actualizadaHoy?'good':'warn');
 }
 function cambiarDireccionBancoCR(){$('montoBancoCR').value='';$('comisionBancoCR').value=0;mostrarBancosCR();}
 async function consultarBancosCR(){
