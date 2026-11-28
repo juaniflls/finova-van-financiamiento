@@ -35,4 +35,4 @@ Todos los casos son ficticios. Las cifras son resultados del modelo, no estados 
 - Monte Carlo y entrenamiento anual probados en cuatro empresas. Mercado Cedro: 8 pronósticos, escenarios y prompt con evidencia operativa. Panadería Trigal: cotizaciones disponibles.
 - Integridad ZIP de los 18 libros XLSX comprobada. No se detectaron errores JavaScript en los recorridos ejecutados.
 - Resultados numéricos por empresa: `Resultados_pruebas.json`.
-- Límites pendientes: prueba de todas las funciones en Safari y Excel de escritorio, validación con una PYME real, consulta externa de divisas y publicación en GitHub Pages. No es una certificación financiera ni una prueba exhaustiva de todos los casos extremos.
+- Límites pendientes: prueba de todas las funciones en Safari y Excel de escritorio, validación con una PYME real, validación sostenida de fuentes externas. GitHub Pages y una consulta real al BCCR se comprobaron posteriormente el 28 de noviembre de 2026. No es una certificación financiera ni una prueba exhaustiva de todos los casos extremos.

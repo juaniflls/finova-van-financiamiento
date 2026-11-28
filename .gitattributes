@@ -1,0 +1,4 @@
+# El HTML es un artefacto generado por el notebook, no una fuente independiente.
+index.html linguist-generated=true
+*.ipynb linguist-detectable=true
+*.xlsx binary

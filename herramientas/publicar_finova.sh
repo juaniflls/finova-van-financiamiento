@@ -30,7 +30,7 @@ if command -v gh >/dev/null && gh auth status >/dev/null 2>&1; then gh auth setu
 git clone --branch main --single-branch "$REPO" "$TRABAJO/repositorio"
 python3 - "$PAQUETE" "$TRABAJO/repositorio" <<'PY'
 import pathlib,sys,shutil
-src,dst=map(pathlib.Path,sys.argv[1:]); permitidos=['README.md','LICENSE','SECURITY.md','CONTRIBUTING.md','PRIVACIDAD.md','EMPEZAR_AQUI.md','LEEME.md','.gitignore','FINOVA_Generador.ipynb','generar.py','index.html','recursos','demostraciones','docs','manual','herramientas','.github']
+src,dst=map(pathlib.Path,sys.argv[1:]); permitidos=['README.md','CHANGELOG.md','.gitattributes','LICENSE','SECURITY.md','CONTRIBUTING.md','PRIVACIDAD.md','.gitignore','FINOVA_Generador.ipynb','generar.py','index.html','recursos','demostraciones','docs','manual','herramientas','.github']
 for name in permitidos:
     s=src/name; t=dst/name
     if s.is_dir():
@@ -40,9 +40,10 @@ PY
 cd "$TRABAJO/repositorio"
 python3 generar.py
 # Stage only the release paths. Existing archive and history remain intact.
-git add -- README.md LICENSE SECURITY.md CONTRIBUTING.md PRIVACIDAD.md EMPEZAR_AQUI.md LEEME.md .gitignore FINOVA_Generador.ipynb generar.py index.html recursos demostraciones docs manual herramientas .github/workflows/pages.yml .github/workflows/cotizaciones.yml
+git add -- README.md LICENSE SECURITY.md CONTRIBUTING.md PRIVACIDAD.md .gitignore FINOVA_Generador.ipynb generar.py index.html recursos demostraciones docs manual herramientas .github/workflows/pages.yml .github/workflows/cotizaciones.yml
+for f in CHANGELOG.md .gitattributes .github/workflows/release.yml; do [[ ! -f "$f" ]] || git add -- "$f"; done
 if git diff --cached --quiet; then echo 'No hay cambios nuevos.'; exit 0; fi
-git diff --cached --stat
+git --no-pager diff --cached --stat
 printf '\n¿Confirmar commit y push al repositorio público (main)? [s/N] '
 read -r respuesta
 case "$respuesta" in s|S|si|SI|sí|SÍ) ;; *) echo 'Publicación cancelada; no se realizó push.'; exit 0;; esac

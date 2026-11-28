@@ -12,7 +12,7 @@
 
 No requiere una cuenta ni una base de datos centralizada para el análisis principal. El motor se ejecuta en el navegador y el intercambio de información se realiza mediante un libro Excel consolidado. El notebook fuente permite reproducir la aplicación.
 
-> La dirección web indicada requiere activar GitHub Pages y completar el primer despliegue. Las cotizaciones bancarias automáticas dependen de una actualización externa validada; FINOVA no inventa precios ni garantiza su disponibilidad.
+> FINOVA está disponible en GitHub Pages. La consulta automática al BCCR fue verificada el 28 de noviembre de 2026 (37 entidades). Las cotizaciones son indicativas y su vigencia debe confirmarse con cada entidad. Consulte las [versiones publicadas](https://github.com/juaniflls/finova-van-financiamiento/releases).
 
 ## Una empresa, múltiples decisiones
 
@@ -74,17 +74,17 @@ Incluye 15 empresas integrales y dos casos exclusivamente operativos, todos sint
 | Caso | Enfoque destacado | Excel |
 | --- | --- | --- |
 | Grupo Horizonte | Diagnóstico integral | [Abrir libro](demostraciones/01_Grupo_Horizonte_Comercial_S__A_.xlsx) |
-| Lumen Café | Crecimiento | [Abrir libro](demostraciones/02_Lumen_Cafe%E2%95%A0%C3%BC_S__R__L_.xlsx) |
-| Nébula Servicios Digitales | Inversión no viable | [Abrir libro](demostraciones/03_Ne%E2%95%A0%C3%BCbula_Servicios_Digitales_Ltd_.xlsx) |
+| Lumen Café | Crecimiento | [Abrir libro](demostraciones/02_Lumen_Cafe_SRL.xlsx) |
+| Nébula Servicios Digitales | Inversión no viable | [Abrir libro](demostraciones/03_Nebula_Servicios_Digitales_Ltd.xlsx) |
 | Atlas Taller Industrial | Expansión financiada | [Abrir libro](demostraciones/04_Atlas_Taller_Industrial_S__L_.xlsx) |
 | Brisa Servicios Profesionales | Riesgo financiero | [Abrir libro](demostraciones/05_Brisa_Servicios_Profesionales_S__A_.xlsx) |
 | Mercado Cedro | Estacionalidad y demanda | [Abrir libro](demostraciones/06_Mercado_Cedro.xlsx) |
 | Mar Azul Alojamiento | Alojamiento turístico | [Abrir libro](demostraciones/07_Mar_Azul_Alojamiento.xlsx) |
 | Verde Vivo | Materias primas | [Abrir libro](demostraciones/08_Verde_Vivo.xlsx) |
 | Nova Textil | Capacidad laboral | [Abrir libro](demostraciones/09_Nova_Textil.xlsx) |
-| Órbita Estudio | Servicios creativos | [Abrir libro](demostraciones/10_O%E2%95%A0%C3%BCrbita_Estudio.xlsx) |
+| Órbita Estudio | Servicios creativos | [Abrir libro](demostraciones/10_Orbita_Estudio.xlsx) |
 | Costa Solar | Capital intensivo | [Abrir libro](demostraciones/11_Costa_Solar.xlsx) |
-| Panadería Trigal | Ingredientes y proveedores | [Abrir libro](demostraciones/12_Panaderi%E2%95%A0%C3%BCa_Trigal.xlsx) |
+| Panadería Trigal | Ingredientes y proveedores | [Abrir libro](demostraciones/12_Panaderia_Trigal.xlsx) |
 | Punto Farma | Inventario | [Abrir libro](demostraciones/13_Punto_Farma.xlsx) |
 | Ruta Verde | Logística | [Abrir libro](demostraciones/14_Ruta_Verde.xlsx) |
 | Casa Nativa | Recursos compartidos | [Abrir libro](demostraciones/15_Casa_Nativa.xlsx) |
@@ -137,7 +137,7 @@ FINOVA usa dos procesos separados:
 | [GitHub Pages](.github/workflows/pages.yml) | Genera `index.html` y publica los recursos estáticos cuando cambia la aplicación o se ejecuta manualmente. |
 | [Cotizaciones de Costa Rica](.github/workflows/cotizaciones.yml) | Intenta actualizar el archivo público USD/CRC cada cuatro horas y conserva la última copia válida si las fuentes fallan. |
 
-El conversor internacional utiliza ExchangeRate-API bajo solicitud. El comparador bancario tiene dirección, monto y comisión independientes y utiliza cotizaciones de ventanilla USD/CRC. Su extractor intenta consultar el BCCR y admite un respaldo opcional autenticado; el acceso real, la cobertura y la vigencia de las cotizaciones todavía requieren comprobación operativa. No se incluyen cotizaciones automáticas inventadas. En modo local se puede ejecutar el servidor de consulta o importar el archivo de actualización obtenido por el conector.
+El conversor internacional utiliza ExchangeRate-API bajo solicitud. El comparador bancario tiene dirección, monto y comisión independientes y utiliza cotizaciones de ventanilla USD/CRC. Su extractor consulta el cuadro SDDE del BCCR y admite respaldos opcionales. La primera actualización real recuperó 37 entidades; la cobertura y vigencia pueden variar. El comparador distingue la tasa por dólar del monto neto y ordena por importe recibido, mostrando la fecha de actualización de cada entidad. No se incluyen cotizaciones automáticas inventadas. En modo local se puede ejecutar el servidor de consulta o importar el archivo de actualización obtenido por el conector.
 
 **Configuración del mantenedor:** [Publicación GitHub Pages](manual/Publicacion_GitHub_Pages.md). Las claves se guardan en GitHub Secrets, nunca en el HTML ni en el repositorio.
 
@@ -157,7 +157,8 @@ recursos/                Plantilla, extractor bancario y servidor local
 demostraciones/          17 libros XLSX sintéticos
 docs/marca/              Identidad visual y social preview
 docs/capturas/           Capturas originales del software
-manual/                  Guías, metodología y verificaciones
+manual/                  Guías, metodología y pruebas
+CHANGELOG.md             Historial de versiones públicas
 herramientas/            Generación de portada y publicación segura
 .github/workflows/       Despliegue y actualización bancaria
 ```

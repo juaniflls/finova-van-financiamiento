@@ -1,7 +1,7 @@
 # Publicación de FINOVA
 
 Repositorio: https://github.com/juaniflls/finova-van-financiamiento — rama `main`.
-Dirección prevista: https://juaniflls.github.io/finova-van-financiamiento/.
+Dirección pública: https://juaniflls.github.io/finova-van-financiamiento/.
 
 ## 1. Publicación estática
 
@@ -14,7 +14,7 @@ Dirección prevista: https://juaniflls.github.io/finova-van-financiamiento/.
 
 La acción independiente **Actualizar cotizaciones de Costa Rica** se programa cada cuatro horas (UTC) y puede iniciarse manualmente. Requiere Actions habilitado y permiso de escritura del token del workflow sobre `main`. Si la protección de rama impide el push, no lo fuerce: adapte la política de actualización de datos o utilice una rama de datos específica y cambie la URL del lector.
 
-El extractor utiliza Playwright para intentar leer la tabla de ventanilla del BCCR. De forma opcional, si dispone de acceso autorizado a Aster, configure `ASTER_API_KEY` en **Settings → Secrets and variables → Actions → New repository secret**. No introduzca esta clave en el notebook o el navegador. La extracción oficial y el respaldo autenticado están pendientes de validación real; una acción verde de Pages no demuestra que las cotizaciones estén disponibles.
+El extractor consulta primero el servicio público SDDE del BCCR; Playwright queda como respaldo. La consulta real del 28 de noviembre de 2026 recuperó 37 entidades. De forma opcional, si dispone de acceso autorizado a Aster, configure `ASTER_API_KEY` en **Settings → Secrets and variables → Actions → New repository secret**. No introduzca esta clave en el notebook o el navegador. El respaldo autenticado no ha sido validado. Una acción verde de Pages no demuestra por sí sola que las cotizaciones estén disponibles.
 
 El archivo `datos/cotizaciones_bccr.json` solo se actualiza con datos válidos y fechados. FINOVA, en el dominio `juaniflls.github.io`, lee la copia pública de `main` por una URL raw. Esto evita depender de un nuevo despliegue de Pages tras cada actualización automática (los commits del `GITHUB_TOKEN` no disparan otro workflow de Pages). Si falla la extracción, el workflow conserva la última copia; la interfaz indica antigüedad de los registros. Si nunca hubo una consulta válida, se muestra la indisponibilidad. No se distribuye una tabla simulada como real.
 
