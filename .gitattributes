@@ -1,4 +1,4 @@
-# El HTML es un artefacto generado por el notebook, no una fuente independiente.
-index.html linguist-generated=true
-*.ipynb linguist-detectable=true
+# Reconocer los formatos de código utilizados por FINOVA.
+*.ipynb linguist-detectable=true -linguist-generated -linguist-vendored
+*.html linguist-language=HTML linguist-detectable=true -linguist-generated -linguist-vendored
 *.xlsx binary
