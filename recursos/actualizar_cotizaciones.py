@@ -52,6 +52,35 @@ def desde_tablas(tablas):
             break
     return validar(filas)
 
+def oficial_datos():
+    from datetime import timedelta
+    from urllib.parse import urlencode
+    base='https://apim.bccr.fi.cr/SDDE/api/Bccr.GE.SDDE.IndicadoresSitioExterno'
+    headers={'Origin':'https://sdd.bccr.fi.cr','Referer':'https://sdd.bccr.fi.cr/','Accept':'application/json, text/plain, */*','User-Agent':'FINOVA/1.0 (consulta publica de ventanilla)'}
+    def obtener(url, h):
+        with urlopen(Request(url,headers=h),timeout=25) as respuesta:
+            return respuesta.read().decode('utf-8-sig')
+    token=obtener(base+'.ServiciosUsuario.API/Token/GenereCSRF',headers).strip().strip('"')
+    if not token or '.' not in token:
+        raise ValueError('Token público de consulta no disponible.')
+    dia=(datetime.now(timezone.utc)-timedelta(hours=6)).date().isoformat()
+    consulta=base+'.GrupoVariables.API/CuadroPersonalizadoGrupoVariables/ObtenerDatosCuadroPersonalizado?'+urlencode({'idGrupoVariable':1015,'fechaAConsultar':dia})
+    respuesta=json.loads(obtener(consulta,{**headers,'token_csrf':token}))
+    datos=respuesta.get('datos') or {}
+    if not respuesta.get('estado') or not isinstance(datos.get('indicadores'),list):
+        raise ValueError('El cuadro de ventanilla no está disponible.')
+    filas=[]
+    grupo=''
+    for fila in datos['indicadores']:
+        if not isinstance(fila,list):
+            continue
+        celdas=[' '.join(str(c.get('valorEspanol') or '').split()) if isinstance(c,dict) else '' for c in fila]
+        if len(celdas)==1:
+            grupo=celdas[0]
+        elif len(celdas)>=5:
+            filas.append({'entidad':celdas[0],'compra':celdas[1],'venta':celdas[2],'fecha':celdas[4],'tipo':grupo})
+    return validar(filas)
+
 def oficial():
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
@@ -78,7 +107,7 @@ def aster():
 
 def actualizar(destino):
     errores=[]
-    for nombre,func,url in [('BCCR · ventanilla',oficial,OFICIAL),('Aster · ventanilla',aster,API)]:
+    for nombre,func,url in [('BCCR · ventanilla (SDDE)',oficial_datos,OFICIAL),('BCCR · ventanilla',oficial,OFICIAL),('Aster · ventanilla',aster,API)]:
         try:
             filas=func(); obj={'esquema':'finova-bancos-1','moneda':'USD','contramoneda':'CRC','fuente':nombre,'url':url,'consultado':datetime.now(timezone.utc).isoformat(),'cotizaciones':filas}
             destino.parent.mkdir(parents=True,exist_ok=True); temporal=destino.with_suffix('.tmp'); temporal.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8'); temporal.replace(destino)
