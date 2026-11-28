@@ -1,0 +1,39 @@
+name: Actualizar cotizaciones de Costa Rica
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'recursos/actualizar_cotizaciones.py'
+      - '.github/workflows/cotizaciones.yml'
+  schedule:
+    - cron: '17 */4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: finova-cotizaciones
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python recursos/actualizar_cotizaciones.py
+        env:
+          ASTER_API_KEY: ${{ secrets.ASTER_API_KEY }}
+      - run: |
+          git config user.name 'FINOVA datos'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datos/cotizaciones_bccr.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Actualizar cotizaciones de ventanilla'
+            git pull --rebase origin main
+            git push origin main
+          fi

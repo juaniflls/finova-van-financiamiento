@@ -1,17 +1,7 @@
-# Security Policy
+# Seguridad
 
-## Alcance
+FINOVA procesa los libros de trabajo en el navegador. No envíe información empresarial ni archivos con datos personales a issues públicos.
 
-FINOVA es una aplicación local y autónoma: procesa los datos en el navegador y no requiere un backend para su funcionamiento principal.
+Informe vulnerabilidades o errores materiales de cálculo mediante el perfil del mantenedor o la sección Security del repositorio, si está habilitada. Incluya pasos reproducibles con datos sintéticos, navegador y commit afectado.
 
-## Reporte de vulnerabilidades
-
-Si encuentras una vulnerabilidad que pueda exponer datos, ejecutar contenido no esperado o alterar silenciosamente resultados financieros:
-
-- evita publicar detalles explotables en un issue público;
-- contacta al mantenedor mediante su perfil de GitHub;
-- incluye pasos reproducibles y la versión afectada.
-
-## Integridad de los cálculos
-
-Los errores de lógica financiera que puedan producir resultados materialmente incorrectos también deben tratarse como incidencias de alta prioridad, aunque no sean vulnerabilidades de seguridad tradicionales.
+Las consultas externas de divisas son optativas. No incluya claves de API ni archivos reales de clientes en el repositorio.

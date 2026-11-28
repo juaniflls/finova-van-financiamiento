@@ -1,0 +1,43 @@
+{
+  "alcance": "CSS de la interfaz principal; código y datos intactos",
+  "celdas_modificadas": [
+    8
+  ],
+  "html_sin_css_nuevo_identico": true,
+  "sha256_html_anterior": "785b4ad316a565bbea3418a39949e45af2585ac668045ccc54a5eb7b67f161fb",
+  "sha256_html_nuevo": "3e01179bac070bd9ca628d2964e437e0680f1d16a61fdeb0e2ae43492c16bfa4",
+  "prueba_chromium": {
+    "menu": {
+      "desfaseVertical": 0,
+      "iconoLibro": true,
+      "fondoIcono": "none"
+    },
+    "ayuda": {
+      "ancho": 24,
+      "alto": 24,
+      "vector": true
+    },
+    "erroresJS": []
+  },
+  "archivos_excel_identicos": 18,
+  "sha256_excel": {
+    "FINOVA/demostraciones/01_Grupo_Horizonte_Comercial_S__A_.xlsx": "0383cc09a682fffb5d19b7e8ac7b69739f73b718b1665028d5f05cd5e98411b5",
+    "FINOVA/demostraciones/02_Lumen_Café_S__R__L_.xlsx": "1cc81e6a037bb83a518a20c467d82a1fbb80d74c3b8379e8df4cdf4bbe7ebb62",
+    "FINOVA/demostraciones/03_Nébula_Servicios_Digitales_Ltd_.xlsx": "f853e304e59d0700742a482efc798153f2fd0ccf05865902c4e4cdc0856769db",
+    "FINOVA/demostraciones/04_Atlas_Taller_Industrial_S__L_.xlsx": "57e1198a83ea8889564da8e656e28cabd745eee9e46dbb73dc4b924a74f0480c",
+    "FINOVA/demostraciones/05_Brisa_Servicios_Profesionales_S__A_.xlsx": "883c6f256760e837725d5e767e07751ad09528c211bbf7e02347bf161f2678bf",
+    "FINOVA/demostraciones/06_Mercado_Cedro.xlsx": "e1fe8c4d313db2d2bbe5b3b8d071f41dc3eba28a2b50f991914f4bafdda85461",
+    "FINOVA/demostraciones/07_Mar_Azul_Alojamiento.xlsx": "fbe499bd9e9e3e3a02348d6367ce04009d22f2ba09bca3a6635efaf8c3743756",
+    "FINOVA/demostraciones/08_Verde_Vivo.xlsx": "89e539dd7479580183f6dd80a83a6b286d47fff30cb755a73c0cd6303295ab49",
+    "FINOVA/demostraciones/09_Nova_Textil.xlsx": "d708bfd50e938b8ad12bbae9f5c380cf6cf69543cf72a27a6a9dc843f2a43f12",
+    "FINOVA/demostraciones/10_Órbita_Estudio.xlsx": "0b25ff295ee45b5f65fa7ed73072646fa5c60df598895e87b2e5c4123d1827c4",
+    "FINOVA/demostraciones/11_Costa_Solar.xlsx": "7f91c7a960ac8c45906188c78e80139956376b788f3fb1d9f0a5452173915e63",
+    "FINOVA/demostraciones/12_Panadería_Trigal.xlsx": "a68c786cf76e534f414a0041ebcbac82d4453d86d3264cbf5893341d609701fc",
+    "FINOVA/demostraciones/13_Punto_Farma.xlsx": "09917af562b837b485cd4774a7191ea2574fb224198bcb4769faa04bbb8add53",
+    "FINOVA/demostraciones/14_Ruta_Verde.xlsx": "2201758bbfbb0ba91e93f6713788ac2140437b73fe836e52d652679e474ec1e1",
+    "FINOVA/demostraciones/15_Casa_Nativa.xlsx": "560199fa9d062dd52025c90cd25e9985bbd3861c9f48dd79b584dd0b994afc09",
+    "FINOVA/demostraciones/16_Solo_Produccion_Restaurante.xlsx": "c3a4eb2bcc37070a0ef4d48ebcac908d8c2b8598886336b601b2bd97790382be",
+    "FINOVA/demostraciones/17_Solo_Produccion_Dos_Productos.xlsx": "19e4360441dd45aefb92e310a0ad81c68d0f8fd5b12d157a0f086dfe925819ab",
+    "FINOVA/recursos/FINOVA_Plantilla_Empresarial.xlsx": "563c3af524cedb241772bbac9c4d3fb6d563680a3d48d29c7b33a1031dd537de"
+  }
+}

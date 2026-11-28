@@ -21,3 +21,9 @@ venv/
 *.tmp
 *.temp
 *.log
+
+# Credenciales y entorno local
+.env
+.env.*
+!.env.example
+_site/

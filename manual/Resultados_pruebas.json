@@ -1,0 +1,152 @@
+[
+  {
+    "empresa": "Grupo Horizonte Comercial S. A.",
+    "moneda": "CRC",
+    "productos": 3,
+    "registros": 168,
+    "van": 3237411.1507584564,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "01_Grupo_Horizonte_Comercial_S__A_.xlsx"
+  },
+  {
+    "empresa": "Lumen Café S. R. L.",
+    "moneda": "CRC",
+    "productos": 3,
+    "registros": 168,
+    "van": 3932788.0129631697,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "02_Lumen_Café_S__R__L_.xlsx"
+  },
+  {
+    "empresa": "Nébula Servicios Digitales Ltd.",
+    "moneda": "USD",
+    "productos": 3,
+    "registros": 168,
+    "van": -34569.09978881315,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "03_Nébula_Servicios_Digitales_Ltd_.xlsx"
+  },
+  {
+    "empresa": "Atlas Taller Industrial S. L.",
+    "moneda": "EUR",
+    "productos": 3,
+    "registros": 168,
+    "van": 121382.06174100193,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "04_Atlas_Taller_Industrial_S__L_.xlsx"
+  },
+  {
+    "empresa": "Brisa Servicios Profesionales S. A.",
+    "moneda": "MXN",
+    "productos": 3,
+    "registros": 168,
+    "van": 232791.91009915434,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "05_Brisa_Servicios_Profesionales_S__A_.xlsx"
+  },
+  {
+    "empresa": "Mercado Cedro · empresa ficticia",
+    "moneda": "CRC",
+    "productos": 8,
+    "registros": 5840,
+    "van": 2867955.1238241205,
+    "solver": "optimo",
+    "pronosticos": 8,
+    "excel": "06_Mercado_Cedro.xlsx"
+  },
+  {
+    "empresa": "Mar Azul Alojamiento · empresa ficticia",
+    "moneda": "CRC",
+    "productos": 3,
+    "registros": 336,
+    "van": 1500991.0377335649,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "07_Mar_Azul_Alojamiento.xlsx"
+  },
+  {
+    "empresa": "Verde Vivo · empresa ficticia",
+    "moneda": "COP",
+    "productos": 3,
+    "registros": 336,
+    "van": 18431.66887500415,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "08_Verde_Vivo.xlsx"
+  },
+  {
+    "empresa": "Nova Textil · empresa ficticia",
+    "moneda": "MXN",
+    "productos": 3,
+    "registros": 336,
+    "van": 268055.1344781212,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "09_Nova_Textil.xlsx"
+  },
+  {
+    "empresa": "Órbita Estudio · empresa ficticia",
+    "moneda": "USD",
+    "productos": 3,
+    "registros": 336,
+    "van": 64394.94002010937,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "10_Órbita_Estudio.xlsx"
+  },
+  {
+    "empresa": "Costa Solar · empresa ficticia",
+    "moneda": "EUR",
+    "productos": 3,
+    "registros": 336,
+    "van": 124239.94145415898,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "11_Costa_Solar.xlsx"
+  },
+  {
+    "empresa": "Panadería Trigal · empresa ficticia",
+    "moneda": "CRC",
+    "productos": 4,
+    "registros": 448,
+    "van": 1801442.5285274205,
+    "solver": "optimo",
+    "pronosticos": 4,
+    "excel": "12_Panadería_Trigal.xlsx"
+  },
+  {
+    "empresa": "Punto Farma · empresa ficticia",
+    "moneda": "CLP",
+    "productos": 3,
+    "registros": 336,
+    "van": 6317256.57930446,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "13_Punto_Farma.xlsx"
+  },
+  {
+    "empresa": "Ruta Verde · empresa ficticia",
+    "moneda": "CRC",
+    "productos": 3,
+    "registros": 336,
+    "van": 3140593.194767708,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "14_Ruta_Verde.xlsx"
+  },
+  {
+    "empresa": "Casa Nativa · empresa ficticia",
+    "moneda": "PEN",
+    "productos": 3,
+    "registros": 336,
+    "van": 17747.262045394404,
+    "solver": "optimo",
+    "pronosticos": 3,
+    "excel": "15_Casa_Nativa.xlsx"
+  }
+]

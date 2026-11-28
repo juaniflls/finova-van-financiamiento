@@ -1,0 +1,51 @@
+name: Publicar FINOVA en GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'FINOVA_Generador.ipynb'
+      - 'generar.py'
+      - 'recursos/FINOVA_Plantilla_Empresarial.xlsx'
+      - 'demostraciones/**'
+      - 'docs/marca/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: finova-pages
+  cancel-in-progress: false
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/configure-pages@v5
+      - name: Generar aplicación
+        run: python generar.py
+      - name: Preparar sitio estático
+        run: |
+          mkdir -p _site/recursos _site/demostraciones _site/docs/marca
+          cp index.html _site/
+          cp recursos/FINOVA_Plantilla_Empresarial.xlsx _site/recursos/
+          cp demostraciones/*.xlsx _site/demostraciones/
+          cp docs/marca/logo.svg _site/docs/marca/
+          cp PRIVACIDAD.md LICENSE _site/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

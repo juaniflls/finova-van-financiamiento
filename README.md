@@ -1,248 +1,167 @@
-# FINOVA · Evaluación financiera de proyectos
+<div align="center">
+  <img src="docs/marca/portada.png" alt="FINOVA — De los datos a las decisiones. Interfaz real de la plataforma." width="100%">
+  <br><br>
+  <a href="https://juaniflls.github.io/finova-van-financiamiento/"><strong>Abrir FINOVA en la web</strong></a> · <a href="recursos/FINOVA_Plantilla_Empresarial.xlsx">Plantilla Excel</a> · <a href="manual/Manual_de_usuario.md">Manual de usuario</a> · <a href="manual/Metodologia.md">Metodología</a>
+  <br><br>
+  <img src="https://img.shields.io/badge/Licencia-MIT-246e91" alt="MIT"> <img src="https://img.shields.io/badge/Datos-procesamiento%20local-217e72" alt="Procesamiento local"> <img src="https://img.shields.io/badge/Excel-XLSX-217346" alt="Excel XLSX"> <img src="https://img.shields.io/badge/Interfaz-Aero%20Glass-367d9e" alt="Aero Glass">
+</div>
 
-<p align="center">
-  <img src="docs/assets/branding/finova-hero.png" alt="FINOVA" width="100%" />
-</p>
+# FINOVA | Inteligencia financiera empresarial
 
-<p align="center">
-  <strong>Aplicación autónoma para evaluar proyectos con CAPM, WACC, VAN, TIR, DSCR, escenarios y presentación ejecutiva.</strong>
-</p>
+**Una plataforma web de análisis cuantitativo, planificación financiera y optimización operativa para pequeñas y medianas empresas.** FINOVA reúne los datos de una empresa en un espacio de trabajo único. Permite interpretar su desempeño, valorar inversiones, evaluar créditos, medir incertidumbre, anticipar demanda y asignar recursos bajo restricciones, con resultados auditables y explicaciones orientadas a decisiones.
 
-<p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-4.1-173781?style=flat-square">
-  <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-18b8d3?style=flat-square">
-  <img alt="HTML" src="https://img.shields.io/badge/HTML5-aut%C3%B3nomo-E34F26?style=flat-square">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?style=flat-square">
-  <img alt="Python" src="https://img.shields.io/badge/Python-notebook-3776AB?style=flat-square">
-</p>
+No requiere una cuenta ni una base de datos centralizada para el análisis principal. El motor se ejecuta en el navegador y el intercambio de información se realiza mediante un libro Excel consolidado. El notebook fuente permite reproducir la aplicación.
 
-## Descripción
+> La dirección web indicada requiere activar GitHub Pages y completar el primer despliegue. Las cotizaciones bancarias automáticas dependen de una actualización externa validada; FINOVA no inventa precios ni garantiza su disponibilidad.
 
-**FINOVA** transforma los supuestos de una inversión en una evaluación financiera clara, auditable y visual.
+## Una empresa, múltiples decisiones
 
-Integra en un solo flujo:
+| Área | Pregunta empresarial | Herramientas |
+| --- | --- | --- |
+| Salud financiera | ¿Cómo está mi empresa? | Análisis horizontal y vertical, indicadores, DuPont, origen y aplicación de fondos, proforma |
+| Inversiones | ¿Conviene invertir? | VAN, TIR, CAPM, WACC, capacidad de pago, sensibilidad |
+| Crédito y ahorro | ¿Cómo me financio? | Sistemas francés, alemán y americano, interés, valor presente y futuro, ahorro, flujos fechados |
+| Riesgo | ¿Qué pasa si cambian las condiciones? | Monte Carlo con semilla reproducible, escenarios y distribución del VAN |
+| Producción · Solver | ¿Qué producir y cuánto? | Programación lineal, cantidades enteras, mínimos, máximos, recursos compartidos, descuentos y reinversión |
+| Pronóstico | ¿Qué puedo anticipar? | Ridge anual; demanda por producto, modelos de referencia y calendario, validación temporal |
+| Optimización de inversiones | ¿Cómo mejorar una inversión? | Buscar objetivo y búsqueda discreta de alternativas con restricciones |
+| Monedas y bancos | ¿Qué conversión me conviene? | Conversor internacional, cotizaciones USD/CRC por entidad, reexpresión empresarial confirmada |
+| Inteligencia financiera | ¿Cómo interpretar los resultados? | Pronóstico local y asistente de prompts con evidencia financiera |
 
-- definición del proyecto;
-- proyección de ingresos y gastos;
-- estructura deuda–capital;
-- costo de capital mediante **CAPM / Ke** y **WACC**;
-- evaluación con **VAN, TIR y payback**;
-- capacidad de pago mediante **DSCR**;
-- análisis de escenarios;
-- riesgos no financieros;
-- y una presentación ejecutiva generada automáticamente.
+## Empezar
 
-La aplicación principal funciona como un **archivo HTML autónomo**, sin servidor y sin librerías financieras externas. El repositorio también incluye el notebook fuente, documentación visual y un escenario JSON listo para cargar.
+1. Abra la aplicación web o genere `index.html` localmente.
+2. Cargue una demostración, cree una empresa o [descargue la plantilla](recursos/FINOVA_Plantilla_Empresarial.xlsx).
+3. Complete las hojas pertinentes a su decisión. No se exige información contable completa para todos los módulos.
+4. Abra el Excel en **Empresa y Excel**, revise los datos disponibles y seleccione el análisis.
+5. Guarde el libro de trabajo para conservar datos y resultados antes de cerrar o recargar.
 
----
+<p align="center"><img src="docs/capturas/01_inicio.webp" alt="Centro de decisiones de FINOVA" width="100%"></p>
 
-## Vista general
+## Galería del producto
 
-<p align="center">
-  <img src="docs/assets/finova-grid-overview.png" alt="Grilla visual de FINOVA" width="100%" />
-</p>
+Las capturas muestran la interfaz real con **Órbita Estudio**, una empresa ficticia. No son maquetas ni imágenes generativas. Los archivos originales se conservan sin redimensionar ni recomprimir.
 
-### Caso demostrativo cargado
+<table>
+  <tr><td width="50%"><strong>Empresa y Excel</strong><br><a href="docs/capturas/02_empresa_excel.webp"><img src="docs/capturas/02_empresa_excel.webp" alt="Empresa y Excel" width="100%"></a></td><td width="50%"><strong>CAPM y WACC</strong><br><a href="docs/capturas/04_costo_capital.webp"><img src="docs/capturas/04_costo_capital.webp" alt="CAPM y WACC" width="100%"></a></td></tr>
+  <tr><td width="50%"><strong>Evaluación de inversiones</strong><br><a href="docs/capturas/03_evaluacion_inversion.webp"><img src="docs/capturas/03_evaluacion_inversion.webp" alt="Evaluación de inversiones" width="100%"></a></td><td width="50%"><strong>Proyección proforma</strong><br><a href="docs/capturas/05_proyeccion.webp"><img src="docs/capturas/05_proyeccion.webp" alt="Proyección proforma" width="100%"></a></td></tr>
+  <tr><td width="50%"><strong>Créditos y valor del dinero</strong><br><a href="docs/capturas/06_creditos.webp"><img src="docs/capturas/06_creditos.webp" alt="Créditos y valor del dinero" width="100%"></a></td><td width="50%"><strong>Riesgo y Monte Carlo</strong><br><a href="docs/capturas/07_monte_carlo.webp"><img src="docs/capturas/07_monte_carlo.webp" alt="Riesgo y Monte Carlo" width="100%"></a></td></tr>
+  <tr><td width="50%"><strong>Solver: resultado óptimo</strong><br><a href="docs/capturas/08_solver.webp"><img src="docs/capturas/08_solver.webp" alt="Solver: resultado óptimo" width="100%"></a></td><td width="50%"><strong>Pronóstico de demanda</strong><br><a href="docs/capturas/09_demanda.webp"><img src="docs/capturas/09_demanda.webp" alt="Pronóstico de demanda" width="100%"></a></td></tr>
+  <tr><td width="50%"><strong>Escenarios operativos y reinversión</strong><br><a href="docs/capturas/10_escenarios.webp"><img src="docs/capturas/10_escenarios.webp" alt="Escenarios operativos y reinversión" width="100%"></a></td><td width="50%"><strong>Optimización de inversiones</strong><br><a href="docs/capturas/11_optimizacion.webp"><img src="docs/capturas/11_optimizacion.webp" alt="Optimización de inversiones" width="100%"></a></td></tr>
+  <tr><td width="50%"><strong>Monedas y cotizaciones</strong><br><a href="docs/capturas/12_monedas.webp"><img src="docs/capturas/12_monedas.webp" alt="Monedas y cotizaciones" width="100%"></a></td><td width="50%"><strong>Inteligencia financiera</strong><br><a href="docs/capturas/13_inteligencia_financiera.webp"><img src="docs/capturas/13_inteligencia_financiera.webp" alt="Inteligencia financiera" width="100%"></a></td></tr>
+  <tr><td width="50%"><strong>Guía interactiva</strong><br><a href="docs/capturas/14_guia_visual.webp"><img src="docs/capturas/14_guia_visual.webp" alt="Guía interactiva" width="100%"></a></td><td width="50%"><strong>Manual de metodología</strong><br><a href="docs/capturas/15_manual_metodologia.webp"><img src="docs/capturas/15_manual_metodologia.webp" alt="Manual de metodología" width="100%"></a></td></tr>
+</table>
 
-<p align="center">
-  <img src="docs/assets/finova-grid-demo.png" alt="FINOVA con escenario demostrativo" width="100%" />
-</p>
+## El libro empresarial
 
----
+La [plantilla XLSX](recursos/FINOVA_Plantilla_Empresarial.xlsx) es una extensión de FINOVA: contiene 21 hojas con instrucciones, validaciones, desplegables y controles de preparación. Puede rellenarse de forma parcial según el análisis requerido.
 
-## Flujo de análisis
+| Bloque | Información |
+| --- | --- |
+| Identificación | Guía, Preparación, Empresa, Monedas y Diccionario |
+| Contabilidad | Estados, Catálogo y Control de estados |
+| Inversión | Proyecto, Flujos y Supuestos |
+| Operaciones | Producción, Productos, Recursos, Consumos y Control operativo |
+| Planeación | Ventas históricas, Presupuestos y Cotizaciones de insumos |
+| Finanzas | Ahorro y Bancos |
 
-1. **Proyecto** — contexto, inversión, horizonte, mercado y supuestos estratégicos.
-2. **Flujos operativos** — ingresos, gastos y margen por año.
-3. **Financiamiento** — deuda, capital propio, tasa, plazo, amortización y escudo fiscal.
-4. **Costo de capital** — CAPM / Ke, Kd efectivo y WACC.
-5. **Evaluación** — VAN, TIR, tasa requerida, spread, DSCR y lectura ejecutiva.
-6. **Escenarios** — sensibilidad del VAN frente a cambios en flujos y tasa de descuento.
-7. **Presentación** — resumen ejecutivo automático del análisis.
+Los libros exportados pueden contener resultados adicionales. Los archivos de clientes no deben publicarse en el repositorio. FINOVA admite libros con su estructura definida, no cualquier formato de ERP sin adaptar las partidas.
 
----
+## Biblioteca de demostraciones
 
-## Métricas y metodología
+Incluye 15 empresas integrales y dos casos exclusivamente operativos, todos sintéticos. Mercado Cedro incorpora 730 días y 5.840 registros de ventas; las demás empresas permiten explorar estructuras y riesgos diferentes. Las demostraciones ilustran funcionalidades, no constituyen información auditada ni una conciliación contable integral de cada venta histórica.
 
-FINOVA implementa directamente las ecuaciones financieras; no delega los resultados a una librería de finanzas.
+| Caso | Enfoque destacado | Excel |
+| --- | --- | --- |
+| Grupo Horizonte | Diagnóstico integral | [Abrir libro](demostraciones/01_Grupo_Horizonte_Comercial_S__A_.xlsx) |
+| Lumen Café | Crecimiento | [Abrir libro](demostraciones/02_Lumen_Cafe%E2%95%A0%C3%BC_S__R__L_.xlsx) |
+| Nébula Servicios Digitales | Inversión no viable | [Abrir libro](demostraciones/03_Ne%E2%95%A0%C3%BCbula_Servicios_Digitales_Ltd_.xlsx) |
+| Atlas Taller Industrial | Expansión financiada | [Abrir libro](demostraciones/04_Atlas_Taller_Industrial_S__L_.xlsx) |
+| Brisa Servicios Profesionales | Riesgo financiero | [Abrir libro](demostraciones/05_Brisa_Servicios_Profesionales_S__A_.xlsx) |
+| Mercado Cedro | Estacionalidad y demanda | [Abrir libro](demostraciones/06_Mercado_Cedro.xlsx) |
+| Mar Azul Alojamiento | Alojamiento turístico | [Abrir libro](demostraciones/07_Mar_Azul_Alojamiento.xlsx) |
+| Verde Vivo | Materias primas | [Abrir libro](demostraciones/08_Verde_Vivo.xlsx) |
+| Nova Textil | Capacidad laboral | [Abrir libro](demostraciones/09_Nova_Textil.xlsx) |
+| Órbita Estudio | Servicios creativos | [Abrir libro](demostraciones/10_O%E2%95%A0%C3%BCrbita_Estudio.xlsx) |
+| Costa Solar | Capital intensivo | [Abrir libro](demostraciones/11_Costa_Solar.xlsx) |
+| Panadería Trigal | Ingredientes y proveedores | [Abrir libro](demostraciones/12_Panaderi%E2%95%A0%C3%BCa_Trigal.xlsx) |
+| Punto Farma | Inventario | [Abrir libro](demostraciones/13_Punto_Farma.xlsx) |
+| Ruta Verde | Logística | [Abrir libro](demostraciones/14_Ruta_Verde.xlsx) |
+| Casa Nativa | Recursos compartidos | [Abrir libro](demostraciones/15_Casa_Nativa.xlsx) |
+| Restaurante (operativo) | Solver de producción | [Abrir libro](demostraciones/16_Solo_Produccion_Restaurante.xlsx) |
+| Dos productos (operativo) | Solver con mínimos contratados | [Abrir libro](demostraciones/17_Solo_Produccion_Dos_Productos.xlsx) |
 
-### CAPM
+## Arquitectura y metodología
 
-```text
-Ke = rf + β × ERP + CRP
+```mermaid
+flowchart TD
+    A[Excel empresarial o ingreso manual] --> B[Empresa activa y control de datos]
+    B --> C[Estados financieros e inversiones]
+    B --> D[Producción y ventas]
+    C --> E[Riesgo y optimización]
+    D --> F[Pronóstico de demanda y Solver]
+    C --> G[Inteligencia financiera y proforma]
+    E --> H[Decisiones y resultados]
+    F --> H
+    G --> H
+    H --> I[Exportación Excel y presentación]
 ```
 
-### WACC
+- **Python/Jupyter:** código fuente y generación reproducible del sitio.
+- **HTML, CSS y JavaScript:** interfaz Aero Glass, cálculo y procesamiento XLSX en el cliente.
+- **Finanzas:** flujos operativos descontados a Ke/WACC; servicio de deuda evaluado por separado para evitar doble conteo.
+- **Investigación de operaciones:** simplex y ramificación para cantidades enteras; se distingue optimalidad de factibilidad.
+- **Modelos predictivos:** Ridge y referencias temporales, con error MAE y límites metodológicos explícitos.
+- **Monte Carlo:** escenarios condicionales a distribuciones y supuestos; no son probabilidades observadas.
 
-```text
-WACC = Ke × E/(D+E) + Kd × (1−T) × D/(D+E)
+Consulte [Metodología](manual/Metodologia.md) y [Manual de usuario](manual/Manual_de_usuario.md). El asistente de IA generativa prepara prompts localmente; no incluye un modelo generativo remoto integrado.
+
+## Ejecutar localmente
+
+Requisitos: Python 3.10+ para generar el HTML y un navegador moderno para usarlo. El generador base utiliza la biblioteca estándar de Python.
+
+```bash
+git clone https://github.com/juaniflls/finova-van-financiamiento.git
+cd finova-van-financiamiento
+python3 generar.py
 ```
 
-### VAN
+Abra `index.html`, o ejecute todas las celdas de [FINOVA_Generador.ipynb](FINOVA_Generador.ipynb). Para servirlo con HTTP local sin cotizaciones automáticas, use `python3 -m http.server 8000 --bind 127.0.0.1` y abra `http://127.0.0.1:8000/`.
 
-```text
-VAN = −Inversión inicial + Σ Flujo_t / (1+tasa)^t
-```
+## Publicación y servicios de datos
 
-### Cuota nivelada
+FINOVA usa dos procesos separados:
 
-```text
-Cuota = P × i / (1 − (1+i)^(-n))
-```
+| Proceso | Función |
+| --- | --- |
+| [GitHub Pages](.github/workflows/pages.yml) | Genera `index.html` y publica los recursos estáticos cuando cambia la aplicación o se ejecuta manualmente. |
+| [Cotizaciones de Costa Rica](.github/workflows/cotizaciones.yml) | Intenta actualizar el archivo público USD/CRC cada cuatro horas y conserva la última copia válida si las fuentes fallan. |
 
-### DSCR
+El conversor internacional utiliza ExchangeRate-API bajo solicitud. El comparador bancario tiene dirección, monto y comisión independientes y utiliza cotizaciones de ventanilla USD/CRC. Su extractor intenta consultar el BCCR y admite un respaldo opcional autenticado; el acceso real, la cobertura y la vigencia de las cotizaciones todavía requieren comprobación operativa. No se incluyen cotizaciones automáticas inventadas. En modo local se puede ejecutar el servidor de consulta o importar el archivo de actualización obtenido por el conector.
 
-```text
-DSCR = Flujo operativo / Servicio de deuda
-```
+**Configuración del mantenedor:** [Publicación GitHub Pages](manual/Publicacion_GitHub_Pages.md). Las claves se guardan en GitHub Secrets, nunca en el HTML ni en el repositorio.
 
-Además, FINOVA calcula TIR mediante búsqueda numérica y mantiene separado el análisis de creación de valor del proyecto y la capacidad de pago de la deuda cuando se utiliza WACC.
+## Privacidad, alcance y validación
 
----
+Los libros y modelos se procesan en el navegador. No se envían estados financieros a un servidor de FINOVA. Las consultas de divisas son externas y optativas; compartir un prompt con otro servicio es decisión del usuario. Consulte [Privacidad](PRIVACIDAD.md) y [Seguridad](SECURITY.md).
 
-## Escenario de ejemplo
-
-El repositorio incluye:
-
-`FINOVA_Ejemplo_Centro_Logistico_Aurora.json`
-
-### Expansión Centro Logístico Aurora
-
-**Supuestos principales**
-
-- Inversión inicial: **₡28 000 000**
-- Horizonte: **5 años**
-- Valor residual: **₡4 000 000**
-- Deuda: **45%**
-- Capital propio: **55%**
-- Tasa nominal de deuda: **10.50%**
-- Tasa efectiva anual de deuda: **11.02%**
-- Impuesto: **30%**
-- Ke: **13.18%**
-- WACC: **10.72%**
-
-**Resultados aproximados**
-
-- **VAN:** ₡3 237 411
-- **TIR:** 14.57%
-- **Spread TIR − WACC:** 3.85 p.p.
-- **DSCR mínimo:** 1.78x
-
-<p align="center">
-  <img src="docs/assets/screenshots/after/05-evaluacion-dashboard.png" alt="Dashboard de evaluación de FINOVA" width="100%" />
-</p>
-
----
-
-## Cómo usar FINOVA
-
-### Ejecutar directamente
-
-1. Descarga o clona el repositorio.
-2. Abre `FINOVA_v4.1_Profesional.html` en un navegador moderno.
-3. Ingresa tus propios datos o carga un proyecto guardado.
-
-### Abrir el escenario demo
-
-1. Abre FINOVA.
-2. Pulsa **Abrir**.
-3. Selecciona `FINOVA_Ejemplo_Centro_Logistico_Aurora.json`.
-4. Revisa Proyecto, Flujos, Financiamiento y Costo de capital.
-5. Pulsa **Calcular y evaluar**.
-6. Explora Evaluación, Escenarios y Presentación.
-
-### Regenerar desde Jupyter
-
-Abre `FINOVA_v4.1_Profesional.ipynb` y ejecuta las celdas. El notebook documenta las ecuaciones financieras y genera el HTML autónomo.
-
----
-
-## Capturas
-
-### Estado inicial
-
-<p align="center">
-  <img src="docs/assets/finova-grid-before.png" alt="Estado inicial de FINOVA" width="100%" />
-</p>
-
-### Evaluación
-
-<p align="center">
-  <img src="docs/assets/screenshots/after/05-evaluacion-dashboard.png" alt="Evaluación financiera" width="100%" />
-</p>
-
-### Escenarios
-
-<p align="center">
-  <img src="docs/assets/screenshots/after/07-escenarios.png" alt="Matriz de escenarios" width="100%" />
-</p>
-
-### Presentación ejecutiva
-
-<p align="center">
-  <img src="docs/assets/screenshots/after/13-presentacion-06-conclusion.png" alt="Presentación ejecutiva" width="100%" />
-</p>
-
----
+Los datos de demostración son ficticios. FINOVA es una herramienta de apoyo a decisiones, no un sistema contable certificado ni asesoría financiera, fiscal o legal. Los resultados dependen de la calidad de los datos, los supuestos y las restricciones. Se requiere validar el uso con registros reales y las fuentes externas antes de adoptar decisiones empresariales.
 
 ## Estructura del repositorio
 
 ```text
-.
-├── FINOVA_v4.1_Profesional.html
-├── FINOVA_v4.1_Profesional.ipynb
-├── FINOVA_Ejemplo_Centro_Logistico_Aurora.json
-├── README.md
-├── LICENSE
-├── CONTRIBUTING.md
-├── SECURITY.md
-├── .gitignore
-├── archive/
-│   └── finova-van-financiamiento-original.zip
-└── docs/
-    ├── CAMBIOS_FINOVA_v4.md
-    └── assets/
-        ├── branding/
-        │   ├── finova-hero.png
-        │   └── finova-social-preview.jpg
-        ├── finova-grid-before.png
-        ├── finova-grid-demo.png
-        ├── finova-grid-overview.png
-        └── screenshots/
-            ├── before/
-            └── after/
+FINOVA_Generador.ipynb    Fuente reproducible de la aplicación
+index.html               Aplicación web generada
+generar.py               Generador desde Terminal
+recursos/                Plantilla, extractor bancario y servidor local
+demostraciones/          17 libros XLSX sintéticos
+docs/marca/              Identidad visual y social preview
+docs/capturas/           Capturas originales del software
+manual/                  Guías, metodología y verificaciones
+herramientas/            Generación de portada y publicación segura
+.github/workflows/       Despliegue y actualización bancaria
 ```
 
----
+## Autoría y licencia
 
-## Tecnologías
-
-- **Python / Jupyter** — auditoría del modelo y generación del HTML.
-- **HTML5** — estructura de la aplicación.
-- **CSS3** — diseño, dashboard, gráficos y presentación.
-- **JavaScript puro** — cálculos financieros, validación, escenarios, gráficos y persistencia de proyectos.
-- **JSON** — importación y exportación de escenarios.
-
-No se requieren NumPy, pandas, SciPy, Plotly, React, Flask o servicios externos para ejecutar FINOVA.
-
----
-
-## Documentación y colaboración
-
-- [Guía de contribución](CONTRIBUTING.md)
-- [Política de seguridad](SECURITY.md)
-- [Cambios de FINOVA v4](docs/CAMBIOS_FINOVA_v4.md)
-
----
-
-## Licencia
-
-Este proyecto se distribuye bajo la **MIT License**. Consulta [LICENSE](LICENSE) para los términos completos.
-
-Copyright © 2026 **Juan Ignacio Garbanzo Fallas**.
-
----
-
-## Aviso
-
-FINOVA es una herramienta de evaluación financiera de proyectos. Los resultados de CAPM, WACC, VAN, TIR, DSCR y escenarios dependen de los supuestos ingresados. No sustituye asesoría financiera, contable, tributaria, legal, de mercado o de riesgo especializada.
+Desarrollado por **Juan Ignacio Garbanzo Fallas**. [Perfil de GitHub](https://github.com/juaniflls) · [Contribuir](CONTRIBUTING.md) · [Licencia MIT](LICENSE).
