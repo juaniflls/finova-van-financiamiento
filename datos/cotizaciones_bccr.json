@@ -4,13 +4,13 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-11-30T08:21:39.131438+00:00",
+  "consultado": "2026-12-01T02:02:43.983976+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
-      "compra": 440.11,
-      "venta": 445.98,
-      "fecha": "2026-11-27",
+      "compra": 438.43,
+      "venta": 444.3,
+      "fecha": "2026-11-30",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -34,7 +34,7 @@
       "entidad": "BN Valores S.A., Puesto de Bolsa",
       "compra": 436.0,
       "venta": 450.0,
-      "fecha": "2026-11-27",
+      "fecha": "2026-11-30",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
@@ -42,7 +42,7 @@
       "entidad": "Banco BAC San José S.A.",
       "compra": 436.0,
       "venta": 450.0,
-      "fecha": "2026-11-27",
+      "fecha": "2026-11-30",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -74,7 +74,7 @@
       "entidad": "Banco Davivienda (Costa Rica) S.A",
       "compra": 433.0,
       "venta": 451.0,
-      "fecha": "2026-11-20",
+      "fecha": "2026-11-30",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -98,7 +98,7 @@
       "entidad": "Banco Lafise S.A.",
       "compra": 433.0,
       "venta": 451.0,
-      "fecha": "2026-11-27",
+      "fecha": "2026-11-30",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -106,7 +106,7 @@
       "entidad": "Banco Nacional de Costa Rica",
       "compra": 436.0,
       "venta": 450.0,
-      "fecha": "2026-11-27",
+      "fecha": "2026-11-30",
       "tipo": "Bancos públicos",
       "desactualizada": false
     },
@@ -194,7 +194,7 @@
       "entidad": "Cooperativa CREDECOOP R.L.",
       "compra": 435.0,
       "venta": 453.0,
-      "fecha": "2026-11-20",
+      "fecha": "2026-11-30",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -218,7 +218,7 @@
       "entidad": "Cooperativa San Marcos R.L.",
       "compra": 437.0,
       "venta": 450.0,
-      "fecha": "2026-11-19",
+      "fecha": "2026-11-30",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -226,7 +226,7 @@
       "entidad": "DAVIBANK de Costa Rica S.A.",
       "compra": 433.0,
       "venta": 451.0,
-      "fecha": "2026-11-27",
+      "fecha": "2026-11-30",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -282,7 +282,7 @@
       "entidad": "PB Inversiones SAMA",
       "compra": 436.0,
       "venta": 450.0,
-      "fecha": "2026-11-27",
+      "fecha": "2026-11-30",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
