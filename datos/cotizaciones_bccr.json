@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-04T23:15:10.427589+00:00",
+  "consultado": "2026-12-05T07:45:13.528883+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -16,9 +16,9 @@
     },
     {
       "entidad": "Airpak Casa de Cambio",
-      "compra": 440.0,
-      "venta": 457.0,
-      "fecha": "2026-11-24",
+      "compra": 439.0,
+      "venta": 456.0,
+      "fecha": "2026-12-04",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -64,8 +64,8 @@
     },
     {
       "entidad": "Banco Cathay de Costa Rica S.A.",
-      "compra": 437.5,
-      "venta": 450.0,
+      "compra": 435.5,
+      "venta": 448.0,
       "fecha": "2026-12-04",
       "tipo": "Bancos privados",
       "desactualizada": false
@@ -82,7 +82,7 @@
       "entidad": "Banco General (Costa Rica) S.A.",
       "compra": 435.0,
       "venta": 450.0,
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-04",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -144,8 +144,8 @@
     },
     {
       "entidad": "Casa de Cambio Global Exchange",
-      "compra": 355.55,
-      "venta": 533.33,
+      "compra": 356.21,
+      "venta": 534.31,
       "fecha": "2026-12-04",
       "tipo": "Casas de Cambio",
       "desactualizada": false
@@ -154,7 +154,7 @@
       "entidad": "Casa de Cambio Teledolar S. A.",
       "compra": 439.0,
       "venta": 456.0,
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-05",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -178,7 +178,7 @@
       "entidad": "Coopemep R.L.",
       "compra": 434.0,
       "venta": 448.0,
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-04",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -234,7 +234,7 @@
       "entidad": "Financiera Cafsa S.A.",
       "compra": 432.0,
       "venta": 450.0,
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-04",
       "tipo": "Financieras",
       "desactualizada": false
     },
@@ -248,9 +248,9 @@
     },
     {
       "entidad": "Financiera MultiMoney S.A.",
-      "compra": 438.0,
-      "venta": 446.0,
-      "fecha": "2026-12-02",
+      "compra": 437.0,
+      "venta": 447.0,
+      "fecha": "2026-12-04",
       "tipo": "Financieras",
       "desactualizada": false
     },
