@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-05T17:14:10.970588+00:00",
+  "consultado": "2026-12-06T01:41:49.037574+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -82,7 +82,7 @@
       "entidad": "Banco General (Costa Rica) S.A.",
       "compra": 435.0,
       "venta": 450.0,
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-05",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
