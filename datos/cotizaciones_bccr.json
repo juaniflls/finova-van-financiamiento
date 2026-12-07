@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-06T22:47:56.163500+00:00",
+  "consultado": "2026-12-07T08:09:45.021714+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -154,7 +154,7 @@
       "entidad": "Casa de Cambio Teledolar S. A.",
       "compra": 439.0,
       "venta": 456.0,
-      "fecha": "2026-12-06",
+      "fecha": "2026-12-07",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -186,7 +186,7 @@
       "entidad": "Cooperativa COOCIQUE R.L.",
       "compra": 436.0,
       "venta": 450.0,
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-07",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
