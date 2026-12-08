@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-07T22:01:17.017313+00:00",
+  "consultado": "2026-12-08T10:55:50.379723+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -16,9 +16,9 @@
     },
     {
       "entidad": "Airpak Casa de Cambio",
-      "compra": 439.0,
-      "venta": 456.0,
-      "fecha": "2026-12-04",
+      "compra": 440.0,
+      "venta": 457.0,
+      "fecha": "2026-12-07",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -82,7 +82,7 @@
       "entidad": "Banco General (Costa Rica) S.A.",
       "compra": 435.0,
       "venta": 450.0,
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-07",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -144,9 +144,9 @@
     },
     {
       "entidad": "Casa de Cambio Global Exchange",
-      "compra": 356.21,
-      "venta": 534.31,
-      "fecha": "2026-12-04",
+      "compra": 356.63,
+      "venta": 534.95,
+      "fecha": "2026-12-07",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -154,7 +154,7 @@
       "entidad": "Casa de Cambio Teledolar S. A.",
       "compra": 440.0,
       "venta": 457.0,
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-08",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -168,9 +168,9 @@
     },
     {
       "entidad": "Coopecaja R.L.",
-      "compra": 435.0,
-      "venta": 449.0,
-      "fecha": "2026-12-03",
+      "compra": 437.0,
+      "venta": 451.0,
+      "fecha": "2026-12-07",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -186,7 +186,7 @@
       "entidad": "Cooperativa COOCIQUE R.L.",
       "compra": 435.0,
       "venta": 453.0,
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-08",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -248,9 +248,9 @@
     },
     {
       "entidad": "Financiera MultiMoney S.A.",
-      "compra": 437.0,
+      "compra": 439.0,
       "venta": 447.0,
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-07",
       "tipo": "Financieras",
       "desactualizada": false
     },
@@ -288,17 +288,17 @@
     },
     {
       "entidad": "PRIVAL Securities Puesto de Bolsa S.A",
-      "compra": 434.0,
-      "venta": 448.0,
+      "compra": 436.0,
+      "venta": 450.0,
       "fecha": "2026-12-07",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
     {
       "entidad": "Popular Valores, Puesto de Bolsa",
-      "compra": 435.0,
-      "venta": 449.0,
-      "fecha": "2026-12-03",
+      "compra": 437.0,
+      "venta": 451.0,
+      "fecha": "2026-12-07",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     }
