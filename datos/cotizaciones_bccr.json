@@ -4,21 +4,21 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-16T15:24:24.278774+00:00",
+  "consultado": "2026-12-16T23:03:31.347541+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
-      "compra": 439.21,
-      "venta": 447.33,
-      "fecha": "2026-12-15",
+      "compra": 439.3,
+      "venta": 447.11,
+      "fecha": "2026-12-16",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
     {
       "entidad": "Airpak Casa de Cambio",
-      "compra": 440.0,
+      "compra": 438.0,
       "venta": 457.0,
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-16",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -32,16 +32,16 @@
     },
     {
       "entidad": "BN Valores S.A., Puesto de Bolsa",
-      "compra": 436.0,
-      "venta": 450.0,
+      "compra": 435.0,
+      "venta": 449.0,
       "fecha": "2026-12-16",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
     {
       "entidad": "Banco BAC San José S.A.",
-      "compra": 436.0,
-      "venta": 450.0,
+      "compra": 435.0,
+      "venta": 449.0,
       "fecha": "2026-12-16",
       "tipo": "Bancos privados",
       "desactualizada": false
@@ -120,17 +120,17 @@
     },
     {
       "entidad": "Banco Promérica S.A.",
-      "compra": 432.0,
-      "venta": 450.0,
-      "fecha": "2026-12-10",
+      "compra": 431.0,
+      "venta": 449.0,
+      "fecha": "2026-12-16",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
     {
       "entidad": "Banco de Costa Rica",
-      "compra": 436.0,
-      "venta": 450.0,
-      "fecha": "2026-12-09",
+      "compra": 435.0,
+      "venta": 449.0,
+      "fecha": "2026-12-16",
       "tipo": "Bancos públicos",
       "desactualizada": false
     },
@@ -144,25 +144,25 @@
     },
     {
       "entidad": "Casa de Cambio Global Exchange",
-      "compra": 356.09,
-      "venta": 534.13,
-      "fecha": "2026-12-14",
+      "compra": 355.87,
+      "venta": 533.81,
+      "fecha": "2026-12-16",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
     {
       "entidad": "Casa de Cambio Teledolar S. A.",
-      "compra": 440.0,
-      "venta": 457.0,
+      "compra": 438.0,
+      "venta": 455.0,
       "fecha": "2026-12-16",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
     {
       "entidad": "Coope-ANDE N°1 R.L.",
-      "compra": 437.0,
-      "venta": 451.5,
-      "fecha": "2026-12-14",
+      "compra": 436.1,
+      "venta": 450.6,
+      "fecha": "2026-12-16",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -208,9 +208,9 @@
     },
     {
       "entidad": "Cooperativa Nacional de Educadores R.L. (COOPENAE)",
-      "compra": 437.0,
-      "venta": 450.0,
-      "fecha": "2026-12-11",
+      "compra": 436.0,
+      "venta": 449.0,
+      "fecha": "2026-12-16",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -226,7 +226,7 @@
       "entidad": "DAVIBANK de Costa Rica S.A.",
       "compra": 432.0,
       "venta": 450.0,
-      "fecha": "2026-12-15",
+      "fecha": "2026-12-16",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -256,9 +256,9 @@
     },
     {
       "entidad": "Grupo Mutual Alajuela - La Vivienda de Ahorro y Préstamo",
-      "compra": 437.0,
-      "venta": 452.0,
-      "fecha": "2026-12-10",
+      "compra": 436.0,
+      "venta": 451.0,
+      "fecha": "2026-12-16",
       "tipo": "Mutuales de Vivienda",
       "desactualizada": false
     },
@@ -280,8 +280,8 @@
     },
     {
       "entidad": "PB Inversiones SAMA",
-      "compra": 436.0,
-      "venta": 450.0,
+      "compra": 435.0,
+      "venta": 449.0,
       "fecha": "2026-12-16",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
@@ -290,7 +290,7 @@
       "entidad": "PRIVAL Securities Puesto de Bolsa S.A",
       "compra": 436.0,
       "venta": 450.0,
-      "fecha": "2026-12-15",
+      "fecha": "2026-12-16",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
