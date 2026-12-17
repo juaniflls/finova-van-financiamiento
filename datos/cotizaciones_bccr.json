@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-17T05:52:05.298662+00:00",
+  "consultado": "2026-12-17T15:05:32.878361+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -34,7 +34,7 @@
       "entidad": "BN Valores S.A., Puesto de Bolsa",
       "compra": 435.0,
       "venta": 449.0,
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
@@ -42,7 +42,7 @@
       "entidad": "Banco BAC San José S.A.",
       "compra": 435.0,
       "venta": 449.0,
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -96,9 +96,9 @@
     },
     {
       "entidad": "Banco Lafise S.A.",
-      "compra": 433.0,
-      "venta": 451.0,
-      "fecha": "2026-12-16",
+      "compra": 432.0,
+      "venta": 450.0,
+      "fecha": "2026-12-17",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -106,7 +106,7 @@
       "entidad": "Banco Nacional de Costa Rica",
       "compra": 435.0,
       "venta": 449.0,
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "tipo": "Bancos públicos",
       "desactualizada": false
     },
@@ -154,7 +154,7 @@
       "entidad": "Casa de Cambio Teledolar S. A.",
       "compra": 438.0,
       "venta": 455.0,
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -186,7 +186,7 @@
       "entidad": "Cooperativa COOCIQUE R.L.",
       "compra": 435.0,
       "venta": 453.0,
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -282,7 +282,7 @@
       "entidad": "PB Inversiones SAMA",
       "compra": 435.0,
       "venta": 449.0,
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
