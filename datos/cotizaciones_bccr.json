@@ -4,12 +4,12 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-17T20:34:27.917563+00:00",
+  "consultado": "2026-12-18T05:22:33.705398+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
-      "compra": 439.27,
-      "venta": 447.04,
+      "compra": 439.56,
+      "venta": 447.38,
       "fecha": "2026-12-17",
       "tipo": "Casas de Cambio",
       "desactualizada": false
@@ -144,9 +144,9 @@
     },
     {
       "entidad": "Casa de Cambio Global Exchange",
-      "compra": 356.22,
-      "venta": 534.32,
-      "fecha": "2026-12-16",
+      "compra": 355.86,
+      "venta": 533.8,
+      "fecha": "2026-12-17",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -234,7 +234,7 @@
       "entidad": "Financiera Cafsa S.A.",
       "compra": 432.0,
       "venta": 450.0,
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "tipo": "Financieras",
       "desactualizada": false
     },
