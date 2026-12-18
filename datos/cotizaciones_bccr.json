@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-18T15:01:08.172354+00:00",
+  "consultado": "2026-12-18T20:31:39.768596+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -64,9 +64,9 @@
     },
     {
       "entidad": "Banco Cathay de Costa Rica S.A.",
-      "compra": 436.75,
-      "venta": 449.25,
-      "fecha": "2026-12-15",
+      "compra": 438.0,
+      "venta": 450.5,
+      "fecha": "2026-12-18",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -98,7 +98,7 @@
       "entidad": "Banco Lafise S.A.",
       "compra": 432.0,
       "venta": 450.0,
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-18",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -128,9 +128,9 @@
     },
     {
       "entidad": "Banco de Costa Rica",
-      "compra": 435.0,
-      "venta": 449.0,
-      "fecha": "2026-12-16",
+      "compra": 437.0,
+      "venta": 451.0,
+      "fecha": "2026-12-18",
       "tipo": "Bancos públicos",
       "desactualizada": false
     },
@@ -208,9 +208,9 @@
     },
     {
       "entidad": "Cooperativa Nacional de Educadores R.L. (COOPENAE)",
-      "compra": 436.0,
-      "venta": 449.0,
-      "fecha": "2026-12-16",
+      "compra": 437.0,
+      "venta": 450.0,
+      "fecha": "2026-12-18",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -226,7 +226,7 @@
       "entidad": "DAVIBANK de Costa Rica S.A.",
       "compra": 432.0,
       "venta": 450.0,
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-18",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -248,9 +248,9 @@
     },
     {
       "entidad": "Financiera MultiMoney S.A.",
-      "compra": 439.0,
-      "venta": 447.0,
-      "fecha": "2026-12-14",
+      "compra": 438.0,
+      "venta": 446.0,
+      "fecha": "2026-12-18",
       "tipo": "Financieras",
       "desactualizada": false
     },
@@ -290,7 +290,7 @@
       "entidad": "PRIVAL Securities Puesto de Bolsa S.A",
       "compra": 436.0,
       "venta": 450.0,
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-18",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
