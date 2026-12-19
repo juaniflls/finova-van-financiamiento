@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-18T20:31:39.768596+00:00",
+  "consultado": "2026-12-19T05:11:44.469490+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -17,8 +17,8 @@
     {
       "entidad": "Airpak Casa de Cambio",
       "compra": 438.0,
-      "venta": 457.0,
-      "fecha": "2026-12-16",
+      "venta": 455.0,
+      "fecha": "2026-12-18",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -64,8 +64,8 @@
     },
     {
       "entidad": "Banco Cathay de Costa Rica S.A.",
-      "compra": 438.0,
-      "venta": 450.5,
+      "compra": 437.25,
+      "venta": 449.75,
       "fecha": "2026-12-18",
       "tipo": "Bancos privados",
       "desactualizada": false
@@ -74,7 +74,7 @@
       "entidad": "Banco Davivienda (Costa Rica) S.A",
       "compra": 433.0,
       "venta": 451.0,
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-18",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -104,8 +104,8 @@
     },
     {
       "entidad": "Banco Nacional de Costa Rica",
-      "compra": 435.0,
-      "venta": 449.0,
+      "compra": 436.0,
+      "venta": 450.0,
       "fecha": "2026-12-18",
       "tipo": "Bancos públicos",
       "desactualizada": false
@@ -120,9 +120,9 @@
     },
     {
       "entidad": "Banco Promérica S.A.",
-      "compra": 431.0,
-      "venta": 449.0,
-      "fecha": "2026-12-16",
+      "compra": 432.0,
+      "venta": 450.0,
+      "fecha": "2026-12-18",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -144,9 +144,9 @@
     },
     {
       "entidad": "Casa de Cambio Global Exchange",
-      "compra": 355.86,
-      "venta": 533.8,
-      "fecha": "2026-12-17",
+      "compra": 356.65,
+      "venta": 534.97,
+      "fecha": "2026-12-18",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -176,9 +176,9 @@
     },
     {
       "entidad": "Coopemep R.L.",
-      "compra": 435.0,
-      "venta": 449.0,
-      "fecha": "2026-12-16",
+      "compra": 436.0,
+      "venta": 450.0,
+      "fecha": "2026-12-18",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -234,7 +234,7 @@
       "entidad": "Financiera Cafsa S.A.",
       "compra": 432.0,
       "venta": 450.0,
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-18",
       "tipo": "Financieras",
       "desactualizada": false
     },
@@ -248,8 +248,8 @@
     },
     {
       "entidad": "Financiera MultiMoney S.A.",
-      "compra": 438.0,
-      "venta": 446.0,
+      "compra": 439.0,
+      "venta": 447.0,
       "fecha": "2026-12-18",
       "tipo": "Financieras",
       "desactualizada": false
@@ -264,9 +264,9 @@
     },
     {
       "entidad": "Mercado Valores de Costa Rica Puesto de Bolsa",
-      "compra": 433.0,
-      "venta": 451.0,
-      "fecha": "2026-12-16",
+      "compra": 434.0,
+      "venta": 452.0,
+      "fecha": "2026-12-18",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
