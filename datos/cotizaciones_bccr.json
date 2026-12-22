@@ -4,13 +4,13 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-21T17:55:23.794459+00:00",
+  "consultado": "2026-12-22T02:09:33.023065+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
-      "compra": 439.56,
-      "venta": 447.38,
-      "fecha": "2026-12-17",
+      "compra": 439.91,
+      "venta": 447.67,
+      "fecha": "2026-12-21",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -104,8 +104,8 @@
     },
     {
       "entidad": "Banco Nacional de Costa Rica",
-      "compra": 436.0,
-      "venta": 450.0,
+      "compra": 437.0,
+      "venta": 451.0,
       "fecha": "2026-12-21",
       "tipo": "Bancos públicos",
       "desactualizada": false
@@ -120,9 +120,9 @@
     },
     {
       "entidad": "Banco Promérica S.A.",
-      "compra": 432.0,
-      "venta": 450.0,
-      "fecha": "2026-12-18",
+      "compra": 433.0,
+      "venta": 451.0,
+      "fecha": "2026-12-21",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -160,9 +160,9 @@
     },
     {
       "entidad": "Coope-ANDE N°1 R.L.",
-      "compra": 436.1,
-      "venta": 450.6,
-      "fecha": "2026-12-16",
+      "compra": 437.0,
+      "venta": 451.5,
+      "fecha": "2026-12-21",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -176,9 +176,9 @@
     },
     {
       "entidad": "Coopemep R.L.",
-      "compra": 436.0,
-      "venta": 450.0,
-      "fecha": "2026-12-18",
+      "compra": 437.0,
+      "venta": 451.0,
+      "fecha": "2026-12-21",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -232,9 +232,9 @@
     },
     {
       "entidad": "Financiera Cafsa S.A.",
-      "compra": 432.0,
-      "venta": 450.0,
-      "fecha": "2026-12-20",
+      "compra": 433.0,
+      "venta": 451.0,
+      "fecha": "2026-12-21",
       "tipo": "Financieras",
       "desactualizada": false
     },
@@ -264,9 +264,9 @@
     },
     {
       "entidad": "Mercado Valores de Costa Rica Puesto de Bolsa",
-      "compra": 434.0,
-      "venta": 452.0,
-      "fecha": "2026-12-18",
+      "compra": 435.0,
+      "venta": 453.0,
+      "fecha": "2026-12-21",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
