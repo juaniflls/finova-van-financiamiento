@@ -4,12 +4,12 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-23T18:59:28.718741+00:00",
+  "consultado": "2026-12-24T00:21:56.842275+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
-      "compra": 442.18,
-      "venta": 450.13,
+      "compra": 443.3,
+      "venta": 451.23,
       "fecha": "2026-12-23",
       "tipo": "Casas de Cambio",
       "desactualizada": false
@@ -24,8 +24,8 @@
     },
     {
       "entidad": "BCT Valores, Puesto De Bolsa, S.A.",
-      "compra": 438.0,
-      "venta": 456.0,
+      "compra": 439.0,
+      "venta": 457.0,
       "fecha": "2026-12-23",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
@@ -40,16 +40,16 @@
     },
     {
       "entidad": "Banco BAC San José S.A.",
-      "compra": 439.0,
-      "venta": 453.0,
+      "compra": 441.0,
+      "venta": 455.0,
       "fecha": "2026-12-23",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
     {
       "entidad": "Banco BCT S.A.",
-      "compra": 438.0,
-      "venta": 456.0,
+      "compra": 439.0,
+      "venta": 457.0,
       "fecha": "2026-12-23",
       "tipo": "Bancos privados",
       "desactualizada": false
@@ -72,9 +72,9 @@
     },
     {
       "entidad": "Banco Davivienda (Costa Rica) S.A",
-      "compra": 435.0,
-      "venta": 453.0,
-      "fecha": "2026-12-22",
+      "compra": 437.0,
+      "venta": 455.0,
+      "fecha": "2026-12-23",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -88,9 +88,9 @@
     },
     {
       "entidad": "Banco Improsa S.A.",
-      "compra": 435.0,
-      "venta": 453.0,
-      "fecha": "2026-12-22",
+      "compra": 436.0,
+      "venta": 454.0,
+      "fecha": "2026-12-23",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -104,32 +104,32 @@
     },
     {
       "entidad": "Banco Nacional de Costa Rica",
-      "compra": 439.0,
-      "venta": 453.0,
+      "compra": 440.0,
+      "venta": 454.0,
       "fecha": "2026-12-23",
       "tipo": "Bancos públicos",
       "desactualizada": false
     },
     {
       "entidad": "Banco Popular y de Desarrollo Comunal",
-      "compra": 439.0,
-      "venta": 453.0,
-      "fecha": "2026-12-22",
+      "compra": 441.0,
+      "venta": 455.0,
+      "fecha": "2026-12-23",
       "tipo": "Bancos públicos",
       "desactualizada": false
     },
     {
       "entidad": "Banco Promérica S.A.",
-      "compra": 435.0,
-      "venta": 453.0,
-      "fecha": "2026-12-22",
+      "compra": 437.0,
+      "venta": 455.0,
+      "fecha": "2026-12-23",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
     {
       "entidad": "Banco de Costa Rica",
-      "compra": 440.0,
-      "venta": 454.0,
+      "compra": 441.0,
+      "venta": 455.0,
       "fecha": "2026-12-23",
       "tipo": "Bancos públicos",
       "desactualizada": false
@@ -152,33 +152,33 @@
     },
     {
       "entidad": "Casa de Cambio Teledolar S. A.",
-      "compra": 441.0,
-      "venta": 458.0,
+      "compra": 442.0,
+      "venta": 459.0,
       "fecha": "2026-12-23",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
     {
       "entidad": "Coope-ANDE N°1 R.L.",
-      "compra": 439.1,
-      "venta": 453.6,
+      "compra": 440.0,
+      "venta": 454.5,
       "fecha": "2026-12-23",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
     {
       "entidad": "Coopecaja R.L.",
-      "compra": 439.0,
-      "venta": 453.0,
-      "fecha": "2026-12-22",
+      "compra": 441.0,
+      "venta": 455.0,
+      "fecha": "2026-12-23",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
     {
       "entidad": "Coopemep R.L.",
-      "compra": 439.0,
-      "venta": 453.0,
-      "fecha": "2026-12-22",
+      "compra": 440.0,
+      "venta": 454.0,
+      "fecha": "2026-12-23",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -200,17 +200,17 @@
     },
     {
       "entidad": "Cooperativa Coopealianza R.L.",
-      "compra": 439.0,
-      "venta": 455.0,
-      "fecha": "2026-12-22",
+      "compra": 440.0,
+      "venta": 456.0,
+      "fecha": "2026-12-23",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
     {
       "entidad": "Cooperativa Nacional de Educadores R.L. (COOPENAE)",
-      "compra": 440.0,
-      "venta": 453.0,
-      "fecha": "2026-12-22",
+      "compra": 441.0,
+      "venta": 454.0,
+      "fecha": "2026-12-23",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -224,17 +224,17 @@
     },
     {
       "entidad": "DAVIBANK de Costa Rica S.A.",
-      "compra": 435.0,
-      "venta": 453.0,
+      "compra": 437.0,
+      "venta": 455.0,
       "fecha": "2026-12-23",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
     {
       "entidad": "Financiera Cafsa S.A.",
-      "compra": 435.0,
-      "venta": 453.0,
-      "fecha": "2026-12-22",
+      "compra": 437.0,
+      "venta": 455.0,
+      "fecha": "2026-12-23",
       "tipo": "Financieras",
       "desactualizada": false
     },
@@ -249,16 +249,16 @@
     {
       "entidad": "Financiera MultiMoney S.A.",
       "compra": 442.0,
-      "venta": 450.0,
-      "fecha": "2026-12-22",
+      "venta": 452.0,
+      "fecha": "2026-12-23",
       "tipo": "Financieras",
       "desactualizada": false
     },
     {
       "entidad": "Grupo Mutual Alajuela - La Vivienda de Ahorro y Préstamo",
-      "compra": 439.0,
-      "venta": 454.0,
-      "fecha": "2026-12-22",
+      "compra": 440.0,
+      "venta": 455.0,
+      "fecha": "2026-12-23",
       "tipo": "Mutuales de Vivienda",
       "desactualizada": false
     },
