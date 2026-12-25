@@ -4,12 +4,12 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-24T18:44:29.200314+00:00",
+  "consultado": "2026-12-25T00:15:30.840483+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
-      "compra": 443.76,
-      "venta": 451.61,
+      "compra": 443.78,
+      "venta": 451.67,
       "fecha": "2026-12-24",
       "tipo": "Casas de Cambio",
       "desactualizada": false
@@ -24,8 +24,8 @@
     },
     {
       "entidad": "BCT Valores, Puesto De Bolsa, S.A.",
-      "compra": 439.0,
-      "venta": 457.0,
+      "compra": 440.0,
+      "venta": 458.0,
       "fecha": "2026-12-24",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
@@ -40,17 +40,17 @@
     },
     {
       "entidad": "Banco BAC San José S.A.",
-      "compra": 441.0,
-      "venta": 455.0,
+      "compra": 442.0,
+      "venta": 456.0,
       "fecha": "2026-12-24",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
     {
       "entidad": "Banco BCT S.A.",
-      "compra": 439.0,
-      "venta": 457.0,
-      "fecha": "2026-12-23",
+      "compra": 440.0,
+      "venta": 458.0,
+      "fecha": "2026-12-24",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -72,24 +72,24 @@
     },
     {
       "entidad": "Banco Davivienda (Costa Rica) S.A",
-      "compra": 437.0,
-      "venta": 455.0,
-      "fecha": "2026-12-23",
+      "compra": 438.0,
+      "venta": 456.0,
+      "fecha": "2026-12-24",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
     {
       "entidad": "Banco General (Costa Rica) S.A.",
-      "compra": 440.0,
-      "venta": 455.0,
-      "fecha": "2026-12-23",
+      "compra": 441.0,
+      "venta": 456.0,
+      "fecha": "2026-12-24",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
     {
       "entidad": "Banco Improsa S.A.",
-      "compra": 437.0,
-      "venta": 455.0,
+      "compra": 438.0,
+      "venta": 456.0,
       "fecha": "2026-12-24",
       "tipo": "Bancos privados",
       "desactualizada": false
@@ -184,8 +184,8 @@
     },
     {
       "entidad": "Cooperativa COOCIQUE R.L.",
-      "compra": 438.0,
-      "venta": 456.0,
+      "compra": 441.0,
+      "venta": 454.0,
       "fecha": "2026-12-24",
       "tipo": "Cooperativas",
       "desactualizada": false
