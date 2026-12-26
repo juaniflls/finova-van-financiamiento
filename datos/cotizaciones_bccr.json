@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-26T14:55:19.691946+00:00",
+  "consultado": "2026-12-26T20:08:14.149148+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -240,9 +240,9 @@
     },
     {
       "entidad": "Financiera Comeca S.A.",
-      "compra": 436.0,
-      "venta": 456.0,
-      "fecha": "2026-12-23",
+      "compra": 438.0,
+      "venta": 458.0,
+      "fecha": "2026-12-26",
       "tipo": "Financieras",
       "desactualizada": false
     },
