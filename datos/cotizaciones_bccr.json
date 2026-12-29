@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-28T19:00:33.136989+00:00",
+  "consultado": "2026-12-29T02:57:47.156711+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -24,16 +24,16 @@
     },
     {
       "entidad": "BCT Valores, Puesto De Bolsa, S.A.",
-      "compra": 440.0,
-      "venta": 458.0,
-      "fecha": "2026-12-24",
+      "compra": 439.0,
+      "venta": 457.0,
+      "fecha": "2026-12-28",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
     {
       "entidad": "BN Valores S.A., Puesto de Bolsa",
-      "compra": 440.0,
-      "venta": 454.0,
+      "compra": 442.0,
+      "venta": 456.0,
       "fecha": "2026-12-28",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
@@ -48,9 +48,9 @@
     },
     {
       "entidad": "Banco BCT S.A.",
-      "compra": 440.0,
-      "venta": 458.0,
-      "fecha": "2026-12-24",
+      "compra": 439.0,
+      "venta": 457.0,
+      "fecha": "2026-12-28",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -112,17 +112,17 @@
     },
     {
       "entidad": "Banco Popular y de Desarrollo Comunal",
-      "compra": 441.0,
-      "venta": 455.0,
-      "fecha": "2026-12-23",
+      "compra": 442.0,
+      "venta": 456.0,
+      "fecha": "2026-12-28",
       "tipo": "Bancos públicos",
       "desactualizada": false
     },
     {
       "entidad": "Banco Promérica S.A.",
-      "compra": 437.0,
-      "venta": 455.0,
-      "fecha": "2026-12-23",
+      "compra": 438.0,
+      "venta": 456.0,
+      "fecha": "2026-12-28",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -160,25 +160,25 @@
     },
     {
       "entidad": "Coope-ANDE N°1 R.L.",
-      "compra": 441.1,
-      "venta": 455.6,
+      "compra": 442.0,
+      "venta": 456.5,
       "fecha": "2026-12-28",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
     {
       "entidad": "Coopecaja R.L.",
-      "compra": 441.0,
-      "venta": 455.0,
-      "fecha": "2026-12-23",
+      "compra": 442.0,
+      "venta": 456.0,
+      "fecha": "2026-12-28",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
     {
       "entidad": "Coopemep R.L.",
-      "compra": 440.0,
-      "venta": 454.0,
-      "fecha": "2026-12-23",
+      "compra": 442.0,
+      "venta": 456.0,
+      "fecha": "2026-12-28",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -200,25 +200,25 @@
     },
     {
       "entidad": "Cooperativa Coopealianza R.L.",
-      "compra": 440.0,
-      "venta": 456.0,
-      "fecha": "2026-12-23",
+      "compra": 442.0,
+      "venta": 458.0,
+      "fecha": "2026-12-28",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
     {
       "entidad": "Cooperativa Nacional de Educadores R.L. (COOPENAE)",
-      "compra": 442.0,
-      "venta": 455.0,
-      "fecha": "2026-12-24",
+      "compra": 443.0,
+      "venta": 456.0,
+      "fecha": "2026-12-28",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
     {
       "entidad": "Cooperativa San Marcos R.L.",
-      "compra": 440.0,
-      "venta": 453.0,
-      "fecha": "2026-12-23",
+      "compra": 442.0,
+      "venta": 455.0,
+      "fecha": "2026-12-28",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -256,9 +256,9 @@
     },
     {
       "entidad": "Grupo Mutual Alajuela - La Vivienda de Ahorro y Préstamo",
-      "compra": 440.0,
-      "venta": 455.0,
-      "fecha": "2026-12-23",
+      "compra": 442.0,
+      "venta": 457.0,
+      "fecha": "2026-12-28",
       "tipo": "Mutuales de Vivienda",
       "desactualizada": false
     },
@@ -288,17 +288,17 @@
     },
     {
       "entidad": "PRIVAL Securities Puesto de Bolsa S.A",
-      "compra": 439.0,
-      "venta": 453.0,
+      "compra": 442.0,
+      "venta": 456.0,
       "fecha": "2026-12-28",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
     {
       "entidad": "Popular Valores, Puesto de Bolsa",
-      "compra": 441.0,
-      "venta": 455.0,
-      "fecha": "2026-12-24",
+      "compra": 442.0,
+      "venta": 456.0,
+      "fecha": "2026-12-28",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     }
