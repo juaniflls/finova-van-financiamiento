@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-29T12:33:23.120246+00:00",
+  "consultado": "2026-12-29T22:13:47.966796+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -24,17 +24,17 @@
     },
     {
       "entidad": "BCT Valores, Puesto De Bolsa, S.A.",
-      "compra": 439.0,
-      "venta": 457.0,
-      "fecha": "2026-12-28",
+      "compra": 440.0,
+      "venta": 458.0,
+      "fecha": "2026-12-29",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
     {
       "entidad": "BN Valores S.A., Puesto de Bolsa",
-      "compra": 442.0,
-      "venta": 456.0,
-      "fecha": "2026-12-28",
+      "compra": 441.0,
+      "venta": 455.0,
+      "fecha": "2026-12-29",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
@@ -42,23 +42,23 @@
       "entidad": "Banco BAC San José S.A.",
       "compra": 442.0,
       "venta": 456.0,
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
     {
       "entidad": "Banco BCT S.A.",
-      "compra": 439.0,
-      "venta": 457.0,
-      "fecha": "2026-12-28",
+      "compra": 440.0,
+      "venta": 458.0,
+      "fecha": "2026-12-29",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
     {
       "entidad": "Banco CMB (Costa Rica) S.A.",
-      "compra": 430.0,
-      "venta": 454.0,
-      "fecha": "2026-12-23",
+      "compra": 434.0,
+      "venta": 458.0,
+      "fecha": "2026-12-29",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -74,7 +74,7 @@
       "entidad": "Banco Davivienda (Costa Rica) S.A",
       "compra": 438.0,
       "venta": 456.0,
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-29",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -98,15 +98,15 @@
       "entidad": "Banco Lafise S.A.",
       "compra": 438.0,
       "venta": 456.0,
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
     {
       "entidad": "Banco Nacional de Costa Rica",
-      "compra": 442.0,
-      "venta": 456.0,
-      "fecha": "2026-12-28",
+      "compra": 441.0,
+      "venta": 455.0,
+      "fecha": "2026-12-29",
       "tipo": "Bancos públicos",
       "desactualizada": false
     },
@@ -160,9 +160,9 @@
     },
     {
       "entidad": "Coope-ANDE N°1 R.L.",
-      "compra": 442.0,
-      "venta": 456.5,
-      "fecha": "2026-12-28",
+      "compra": 442.1,
+      "venta": 456.6,
+      "fecha": "2026-12-29",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -184,8 +184,8 @@
     },
     {
       "entidad": "Cooperativa COOCIQUE R.L.",
-      "compra": 441.0,
-      "venta": 454.0,
+      "compra": 442.0,
+      "venta": 455.0,
       "fecha": "2026-12-29",
       "tipo": "Cooperativas",
       "desactualizada": false
@@ -226,7 +226,7 @@
       "entidad": "DAVIBANK de Costa Rica S.A.",
       "compra": 438.0,
       "venta": 456.0,
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -290,7 +290,7 @@
       "entidad": "PRIVAL Securities Puesto de Bolsa S.A",
       "compra": 442.0,
       "venta": 456.0,
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
