@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-29T02:57:47.156711+00:00",
+  "consultado": "2026-12-29T12:33:23.120246+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -16,9 +16,9 @@
     },
     {
       "entidad": "Airpak Casa de Cambio",
-      "compra": 442.0,
-      "venta": 459.0,
-      "fecha": "2026-12-23",
+      "compra": 443.0,
+      "venta": 460.0,
+      "fecha": "2026-12-28",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -82,7 +82,7 @@
       "entidad": "Banco General (Costa Rica) S.A.",
       "compra": 441.0,
       "venta": 456.0,
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-28",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -144,9 +144,9 @@
     },
     {
       "entidad": "Casa de Cambio Global Exchange",
-      "compra": 361.45,
-      "venta": 542.17,
-      "fecha": "2026-12-24",
+      "compra": 361.14,
+      "venta": 541.7,
+      "fecha": "2026-12-28",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -154,7 +154,7 @@
       "entidad": "Casa de Cambio Teledolar S. A.",
       "compra": 443.0,
       "venta": 460.0,
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -186,7 +186,7 @@
       "entidad": "Cooperativa COOCIQUE R.L.",
       "compra": 441.0,
       "venta": 454.0,
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -234,7 +234,7 @@
       "entidad": "Financiera Cafsa S.A.",
       "compra": 438.0,
       "venta": 456.0,
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-28",
       "tipo": "Financieras",
       "desactualizada": false
     },
