@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-30T16:44:05.740142+00:00",
+  "consultado": "2026-12-30T22:05:28.121077+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -72,9 +72,9 @@
     },
     {
       "entidad": "Banco Davivienda (Costa Rica) S.A",
-      "compra": 438.0,
-      "venta": 456.0,
-      "fecha": "2026-12-29",
+      "compra": 440.0,
+      "venta": 458.0,
+      "fecha": "2026-12-30",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -226,7 +226,7 @@
       "entidad": "DAVIBANK de Costa Rica S.A.",
       "compra": 438.0,
       "venta": 456.0,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -248,9 +248,9 @@
     },
     {
       "entidad": "Financiera MultiMoney S.A.",
-      "compra": 443.0,
-      "venta": 453.0,
-      "fecha": "2026-12-29",
+      "compra": 444.0,
+      "venta": 454.0,
+      "fecha": "2026-12-30",
       "tipo": "Financieras",
       "desactualizada": false
     },
