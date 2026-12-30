@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-30T06:24:46.471084+00:00",
+  "consultado": "2026-12-30T16:44:05.740142+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -34,7 +34,7 @@
       "entidad": "BN Valores S.A., Puesto de Bolsa",
       "compra": 441.0,
       "venta": 455.0,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
@@ -42,7 +42,7 @@
       "entidad": "Banco BAC San José S.A.",
       "compra": 442.0,
       "venta": 456.0,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -98,7 +98,7 @@
       "entidad": "Banco Lafise S.A.",
       "compra": 438.0,
       "venta": 456.0,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -106,7 +106,7 @@
       "entidad": "Banco Nacional de Costa Rica",
       "compra": 441.0,
       "venta": 455.0,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "tipo": "Bancos públicos",
       "desactualizada": false
     },
@@ -154,7 +154,7 @@
       "entidad": "Casa de Cambio Teledolar S. A.",
       "compra": 443.0,
       "venta": 460.0,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -186,7 +186,7 @@
       "entidad": "Cooperativa COOCIQUE R.L.",
       "compra": 442.0,
       "venta": 455.0,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "tipo": "Cooperativas",
       "desactualizada": false
     },
@@ -290,7 +290,7 @@
       "entidad": "PRIVAL Securities Puesto de Bolsa S.A",
       "compra": 442.0,
       "venta": 456.0,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
