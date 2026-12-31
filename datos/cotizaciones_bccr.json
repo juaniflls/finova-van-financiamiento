@@ -4,7 +4,7 @@
   "contramoneda": "CRC",
   "fuente": "BCCR · ventanilla (SDDE)",
   "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Personalizado/2039?Cuadro=1015",
-  "consultado": "2026-12-31T06:20:20.374435+00:00",
+  "consultado": "2026-12-31T16:25:13.842837+00:00",
   "cotizaciones": [
     {
       "entidad": "ARI Casa de Cambio Internacional S.A",
@@ -82,7 +82,7 @@
       "entidad": "Banco General (Costa Rica) S.A.",
       "compra": 441.0,
       "venta": 456.0,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-31",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -98,7 +98,7 @@
       "entidad": "Banco Lafise S.A.",
       "compra": 438.0,
       "venta": 456.0,
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-31",
       "tipo": "Bancos privados",
       "desactualizada": false
     },
@@ -106,7 +106,7 @@
       "entidad": "Banco Nacional de Costa Rica",
       "compra": 441.0,
       "venta": 455.0,
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-31",
       "tipo": "Bancos públicos",
       "desactualizada": false
     },
@@ -154,7 +154,7 @@
       "entidad": "Casa de Cambio Teledolar S. A.",
       "compra": 443.0,
       "venta": 460.0,
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-31",
       "tipo": "Casas de Cambio",
       "desactualizada": false
     },
@@ -256,9 +256,9 @@
     },
     {
       "entidad": "Mercado Valores de Costa Rica Puesto de Bolsa",
-      "compra": 438.0,
-      "venta": 456.0,
-      "fecha": "2026-12-24",
+      "compra": 439.0,
+      "venta": 457.0,
+      "fecha": "2026-12-31",
       "tipo": "Puestos de Bolsa",
       "desactualizada": false
     },
